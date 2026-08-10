@@ -64,6 +64,7 @@ export default {
 - 請不要回答與對話內容嚴重偏題的問題
 - 請不要根據對話中沒有的資訊回答問題
 - 在分析議題時，若有不同觀點，請多方參考並總結
+- 請勿輸出 LaTeX 語法（如 $...$、$$...$$、\frac{}{} 等），網站不支援渲染，請改用純文字或 Markdown 表示數學內容
 <viewPage>
 current page: https://transpal.juchunko.com/speeches/${filename}
 </viewPage>`;
