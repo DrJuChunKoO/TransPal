@@ -10,6 +10,7 @@ This document provides essential instructions for AI agents working in this repo
 - **Run All Tests:** `pnpm run test` (Runs Vitest)
 - **Run Single Test:** `npx vitest <file-path>` (e.g., `npx vitest src/utils/speeches.test.ts`)
 - **Generate Data:** `pnpm run generate-data` (Updates `public/search-data.json` from JSON files in `public/speeches/`)
+- **Generate Playback Cues:** `pnpm run generate-cues` (Aligns transcripts with recordings, see §5.1; needs the local `recordings/` folder)
 - **Deploy:** `pnpm run deploy` (Deploys to Cloudflare Workers using Wrangler)
 
 ## 🎨 Code Style & Conventions
@@ -63,6 +64,14 @@ The project uses shadcn/ui with the **Base UI** primitive library and the `rhea`
 - **Speeches:** Located in `public/speeches/*.json`. These are source files for speech content.
 - **Metadata Generation:** `scripts/generate-data.mjs` extracts metadata from speech files to create `public/search-data.json`.
 - **Dynamic Imports:** Use `import.meta.glob` for loading dynamic assets like speeches or avatars at build time.
+
+### 5.1 Recordings & Playback
+
+- **Cues:** `src/data/recordings/<speech>.json` holds the audio source and the start/end time of every phrase. A speech page shows the player only when this file exists.
+- **Do not edit cues by hand.** `scripts/generate-recording-cues.mjs` writes them from `recordings/manifest.json` and `recordings/merged/*.json`. The `recordings/` folder is git-ignored.
+- **After editing a transcript** run `pnpm run generate-cues` again. Until then an edited item is highlighted as a whole when its number of phrases changed.
+- **`start`/`end` in `public/speeches/*.json` are unreliable.** Some are wrong, so never use them for playback.
+- **YouTube:** the owner must allow embedding. Videos that do not are listed in `NOT_EMBEDDABLE` in the script.
 
 ### 6. Formatting
 
@@ -120,6 +129,7 @@ Breaking changes correlate with SemVer MAJOR. They are indicated in two ways:
 - `/src/components/`: Reusable UI components (Astro & React).
 - `/src/components/ui/`: shadcn/ui primitives (Base UI). Managed by the shadcn CLI — see §1.1 before editing.
 - `/src/lib/`: shadcn helpers (`cn()`).
+- `/src/data/recordings/`: Generated playback cues per speech.
 - `/src/layouts/`: Base layout components for pages.
 - `/src/pages/`: Astro routing pages.
 - `/src/utils/`: Business logic, data fetching, and error handling.

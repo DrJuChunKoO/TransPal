@@ -144,6 +144,27 @@
   }
 }
 
+/* Transcript phrases that can be played, see useTranscriptSync.ts */
+@layer components {
+  body {
+    padding-bottom: var(--player-height, 0px);
+  }
+
+  [data-player-open] [data-start] {
+    @apply cursor-pointer rounded-sm box-decoration-clone transition-colors;
+
+    @media (hover: hover) {
+      &:hover {
+        @apply bg-accent;
+      }
+    }
+
+    &[data-active] {
+      @apply bg-blue-200 dark:bg-blue-900;
+    }
+  }
+}
+
 @utility prose-tight {
   h1,
   h2,

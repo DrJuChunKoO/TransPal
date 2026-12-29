@@ -1,0 +1,49 @@
+---
+import type { SpeechContentItem } from "../types/speech";
+import type { Recording } from "../types/recording";
+import ProseWrapper from "./ProseWrapper.astro";
+import { detectContentType } from "../utils/contentTypeDetection";
+import { processMarkdown } from "../utils/markdownCache";
+import { spanCues, timePhrases } from "../utils/recordings";
+
+export interface Props {
+  items: SpeechContentItem[];
+  recording: Recording;
+}
+
+const { items, recording } = Astro.props;
+
+const isPlain = (text: string) =>
+  detectContentType(text) === "text" && !/[*_`<]/.test(text);
+---
+
+{/* `data-start` and `data-end` are read by useTranscriptSync. */}
+<ProseWrapper size="sm">
+  {
+    items.map(({ id, text }) => {
+      const cues = recording.cues[id];
+      if (!isPlain(text)) {
+        const cue = spanCues(cues ?? []);
+        return (
+          <div
+            data-start={cue?.[0]}
+            data-end={cue?.[1]}
+            set:html={processMarkdown(text)}
+          />
+        );
+      }
+      return (
+        <p>
+          {timePhrases(text, cues).map(({ text: phrase, cue }) =>
+            // set:text, because whitespace inside the tag would be rendered.
+            cue ? (
+              <span data-start={cue[0]} data-end={cue[1]} set:text={phrase} />
+            ) : (
+              <Fragment set:text={phrase} />
+            ),
+          )}
+        </p>
+      );
+    })
+  }
+</ProseWrapper>

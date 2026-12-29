@@ -1,15 +1,20 @@
 ---
-import type { SpeechDetail } from '../types/speech';
+import type { SpeechContentItem, SpeechDetail } from '../types/speech';
+import type { Recording } from '../types/recording';
 import Avatar from './Avatar.astro';
 import MessageText from './MessageText.astro';
 import MarkdownContent from './MarkdownContent.astro';
+import TimedText from './TimedText.astro';
+import { formatTimestamp } from '../utils/playback';
+import { spanCues } from '../utils/recordings';
 
 export interface Props {
   speech: SpeechDetail;
   filename?: string; // Add filename prop for correct URL generation
+  recording?: Recording | null; // Adds timestamps and playback highlighting
 }
 
-const { speech } = Astro.props;
+const { speech, recording } = Astro.props;
 
 // Ensure speech content is an array before filtering
 const speechContent = Array.isArray(speech?.content) ? speech.content : [];
@@ -21,7 +26,7 @@ const speechItems = speechContent.filter(item => item && item.type === 'speech')
 interface GroupedSpeech {
   type: 'grouped-speech' | 'divider' | 'markdown';
   speaker?: string;
-  texts?: string[]; // Array of texts from consecutive speeches
+  items?: SpeechContentItem[]; // Consecutive speeches by one speaker
   text?: string; // For divider and markdown
   id?: string; // For divider
 }
@@ -46,13 +51,13 @@ function groupConsecutiveSpeechItems(items: typeof speechContent): GroupedSpeech
     const lastGrouped = grouped[grouped.length - 1];
     if (lastGrouped?.type === 'grouped-speech' && lastGrouped.speaker === item.speaker) {
       // Add to existing group
-      lastGrouped.texts?.push(item.text);
+      lastGrouped.items?.push(item);
     } else {
       // Start new group
       grouped.push({
         type: 'grouped-speech',
         speaker: item.speaker,
-        texts: [item.text],
+        items: [item],
       });
     }
   }
@@ -88,7 +93,9 @@ function groupConsecutiveSpeechItems(items: typeof speechContent): GroupedSpeech
 
       if (item.type === 'grouped-speech') {
         // Merge multiple texts with line breaks
-        const mergedText = item.texts?.join('\n\n') || '';
+        const items = item.items ?? [];
+        const mergedText = items.map(({ text }) => text).join('\n\n');
+        const cue = recording && spanCues(items.flatMap(({ id }) => recording.cues[id] ?? []));
 
         return (
           <div class="flex gap-4 p-4 rounded-2xl hover:bg-muted transition-colors group relative">
@@ -105,12 +112,26 @@ function groupConsecutiveSpeechItems(items: typeof speechContent): GroupedSpeech
                   <h3 class="font-semibold text-foreground">
                     {item.speaker}
                   </h3>
+                  {cue && (
+                    <button
+                      type="button"
+                      data-seek={cue[0]}
+                      aria-label={`從 ${formatTimestamp(cue[0])} 開始播放`}
+                      class="text-muted-foreground hover:text-foreground -m-2 cursor-pointer rounded p-2 text-xs tabular-nums"
+                    >
+                      {formatTimestamp(cue[0])}
+                    </button>
+                  )}
                 </div>
               </div>
 
               <!-- Message text -->
               <div class="text-foreground">
-                <MessageText content={mergedText} type="auto" size="sm" />
+                {recording ? (
+                  <TimedText items={items} recording={recording} />
+                ) : (
+                  <MessageText content={mergedText} type="auto" size="sm" />
+                )}
               </div>
             </div>
           </div>

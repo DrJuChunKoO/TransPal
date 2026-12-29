@@ -3,7 +3,9 @@ import Layout from "../../layouts/Layout.astro";
 import SpeechContent from "../../components/SpeechContent.astro";
 import MarkdownContent from "../../components/MarkdownContent.astro";
 import ShareButton from "../../components/ShareButton";
+import RecordingPlayer from "../../components/RecordingPlayer";
 import { getSpeech, getSpeeches } from "../../utils/speeches";
+import { getRecording } from "../../utils/recordings";
 import type { SpeechDetail } from "../../types/speech";
 import ChatBot from "../../components/ChatBot";
 import { markdownToPlainText } from "../../utils/markdownText";
@@ -144,6 +146,8 @@ function formatTime(timeString?: string): string {
   if (!timeString) return "";
   return timeString;
 }
+
+const recording = await getRecording(filename);
 
 const pageTitle = `${speech.info.name} - TransPal`;
 
@@ -301,6 +305,18 @@ if (speech.info.time) {
       </div>
 
       {
+        recording && (
+          <div class="mt-4">
+            <RecordingPlayer
+              client:load
+              source={recording.source}
+              duration={recording.duration}
+            />
+          </div>
+        )
+      }
+
+      {
         speech.info.description && (
           <div class="text-foreground mt-3 text-sm leading-relaxed break-all sm:mt-4 sm:text-base">
             <MarkdownContent
@@ -316,7 +332,11 @@ if (speech.info.time) {
     <!-- Speech content -->
     <section aria-labelledby="speech-content-heading">
       <h2 id="speech-content-heading" class="sr-only">對話內容</h2>
-      <SpeechContent speech={speech} filename={filename} />
+      <SpeechContent
+        speech={speech}
+        filename={filename}
+        recording={recording}
+      />
     </section>
 
     <!-- Share section -->

@@ -306,7 +306,7 @@ export default function ChatBot() {
           <motion.button
             type="button"
             layoutId="chat-bot"
-            className="bg-card/75 ring-border/50 text-foreground hover:bg-muted fixed right-4 bottom-4 z-40 flex w-max cursor-pointer items-center gap-2 rounded-full px-4 py-3 text-base shadow-lg ring-1 backdrop-blur-xl transition-colors md:py-2 md:text-sm"
+            className="bg-card/75 ring-border/50 text-foreground hover:bg-muted fixed right-4 bottom-[calc(1rem+var(--player-height,0px))] z-40 flex w-max cursor-pointer items-center gap-2 rounded-full px-4 py-3 text-base shadow-lg ring-1 backdrop-blur-xl transition-colors md:py-2 md:text-sm"
             aria-label="開啟 AI 助手對話視窗"
             aria-expanded={false}
             aria-controls="chat-bot-panel"
@@ -336,7 +336,7 @@ export default function ChatBot() {
               "ring-border/50 fixed flex flex-col overflow-hidden",
               expanded
                 ? "bg-card inset-0 z-50 rounded-none ring-0"
-                : "bg-card/75 right-4 bottom-4 z-40 w-100 max-w-[calc(100vw-32px)] origin-bottom-right rounded-xl shadow-lg ring-1 backdrop-blur-xl",
+                : "bg-card/75 right-4 bottom-[calc(1rem+var(--player-height,0px))] z-40 w-100 max-w-[calc(100vw-32px)] origin-bottom-right rounded-xl shadow-lg ring-1 backdrop-blur-xl",
             )}
           >
             {/* 標題欄 */}

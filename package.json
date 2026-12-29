@@ -8,6 +8,7 @@
   "packageManager": "pnpm@11.1.2",
   "scripts": {
     "dev": "astro dev",
+    "generate-cues": "node scripts/generate-recording-cues.mjs",
     "generate-data": "node scripts/generate-data.mjs",
     "build": "pnpm run generate-data && astro build",
     "preview": "astro preview",
