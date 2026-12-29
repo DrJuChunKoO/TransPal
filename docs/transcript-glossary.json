@@ -1,0 +1,4031 @@
+{
+  "generatedAt": "2026-12-29",
+  "terms": [
+    {
+      "term": "葛如鈞",
+      "category": "立委",
+      "correctInOld": 89,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "葛如軍",
+          "count": 56,
+          "contextual": false
+        },
+        {
+          "text": "葛如君",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "葛文軍",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "葛福軍",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-05-ep277",
+        "2025-03-05-ep281",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-01-29-cy-property-declaration-system-dispute",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ],
+      "note": "新稿從未寫對"
+    },
+    {
+      "term": "寶博士",
+      "category": "立委",
+      "correctInOld": 19,
+      "correctInNew": 15,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "保博士",
+          "count": 6,
+          "contextual": false
+        },
+        {
+          "text": "保國士",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-02-05-ep277",
+        "2025-03-05-ep281",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "賴士葆",
+      "category": "立委",
+      "correctInOld": 56,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "賴世寶",
+          "count": 29,
+          "contextual": false
+        },
+        {
+          "text": "賴世保",
+          "count": 5,
+          "contextual": false
+        },
+        {
+          "text": "賴世伯",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "戴世寶",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "賴世葆",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "賴四寶",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "賴錫寶",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "鍾佳濱",
+      "category": "立委",
+      "correctInOld": 6,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "鍾嘉斌",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "鍾嘉彬",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "林思銘",
+      "category": "立委",
+      "correctInOld": 27,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "林思明",
+          "count": 15,
+          "contextual": false
+        },
+        {
+          "text": "林思敏",
+          "count": 5,
+          "contextual": false
+        },
+        {
+          "text": "林世明",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "林時敏",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "林志明",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "林楚茵",
+      "category": "立委",
+      "correctInOld": 22,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "林楚英",
+          "count": 12,
+          "contextual": false
+        },
+        {
+          "text": "林淑英",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "劉書彬",
+      "category": "立委",
+      "correctInOld": 31,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "劉淑冰",
+          "count": 5,
+          "contextual": false
+        },
+        {
+          "text": "劉淑斌",
+          "count": 4,
+          "contextual": false
+        },
+        {
+          "text": "劉書斌",
+          "count": 4,
+          "contextual": false
+        },
+        {
+          "text": "劉書賓",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "劉樹兵",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "劉樹斌",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "李坤城",
+      "category": "立委",
+      "correctInOld": 13,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "李坤成",
+          "count": 5,
+          "contextual": false
+        },
+        {
+          "text": "李昆成",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "李柏毅",
+      "category": "立委",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "李博義",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "賴惠員",
+      "category": "立委",
+      "correctInOld": 9,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "賴惠媛",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "李彥秀",
+      "category": "立委",
+      "correctInOld": 33,
+      "correctInNew": 19,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "李豔秀",
+          "count": 7,
+          "contextual": false
+        },
+        {
+          "text": "李彥修",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "吳秉叡",
+      "category": "立委",
+      "correctInOld": 18,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "吳秉睿",
+          "count": 15,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "郭國文",
+      "category": "立委",
+      "correctInOld": 29,
+      "correctInNew": 29,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "林宜瑾",
+      "category": "立委",
+      "correctInOld": 7,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "林義景",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "李儀景",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "林英錦",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "范雲",
+      "category": "立委",
+      "correctInOld": 5,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "範雲",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit"
+      ]
+    },
+    {
+      "term": "徐巧芯",
+      "category": "立委",
+      "correctInOld": 4,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "許巧芯",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "徐小新",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "徐巧清",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast"
+      ]
+    },
+    {
+      "term": "吳宗憲",
+      "category": "立委",
+      "correctInOld": 9,
+      "correctInNew": 10,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "吳忠憲",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-12-12-pccu-interview-ai",
+        "2025-03-07-nstc-minister-visit"
+      ]
+    },
+    {
+      "term": "廖偉翔",
+      "category": "立委",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "廖偉祥",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-02-05-ep277",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "張雅琳",
+      "category": "立委",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "張亞麟",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "許毓仁",
+      "category": "立委",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "徐育仁",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "牛煦庭",
+      "category": "立委",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "牛取庭",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "羅廷瑋",
+      "category": "立委",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "羅廷偉",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "邱若華",
+      "category": "立委",
+      "correctInOld": 1,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "韓國瑜",
+      "category": "立委",
+      "correctInOld": 5,
+      "correctInNew": 4,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-pccu-interview-ai",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "陳菁徽",
+      "category": "立委",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "陳金會",
+          "count": 4,
+          "contextual": false
+        },
+        {
+          "text": "陳金輝",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "陳金輝",
+          "count": 4,
+          "contextual": false
+        }
+      ],
+      "speeches": [],
+      "note": "兩版都錯"
+    },
+    {
+      "term": "唐鳳",
+      "category": "官員與人物",
+      "correctInOld": 14,
+      "correctInNew": 14,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "唐風",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-03-06-education-minister-visit"
+      ]
+    },
+    {
+      "term": "卓榮泰",
+      "category": "官員與人物",
+      "correctInOld": 4,
+      "correctInNew": 3,
+      "wrongInOld": [
+        {
+          "text": "索隆泰",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "佐榮泰",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-12-12-pccu-interview-ai",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "彭金隆",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "彭金龍",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": []
+    },
+    {
+      "term": "童政彰",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "廖俊智",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "魏哲家",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "魏哲嘉",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "魏澤家",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": []
+    },
+    {
+      "term": "侯宜秀",
+      "category": "官員與人物",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "侯宜曉",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "侯一秀",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "侯義秀",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "侯一孝",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"],
+      "note": "舊稿同一篇內兩種寫法"
+    },
+    {
+      "term": "楊佳玲",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "楊佳琳",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "楊嘉玲",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "楊家麗",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [],
+      "note": "兩版都錯"
+    },
+    {
+      "term": "鄭麗文",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "政利文",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "鄭立文",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [],
+      "note": "兩版都錯"
+    },
+    {
+      "term": "蔡璟鴻",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "川普",
+      "category": "官員與人物",
+      "correctInOld": 20,
+      "correctInNew": 20,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-03-05-ep281",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "廖江憲",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "嚴宗大",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "蘇煥智",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "書換制",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2024-12-11-ubi-taiwan-1st"]
+    },
+    {
+      "term": "李洋",
+      "category": "官員與人物",
+      "correctInOld": 6,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "李陽",
+          "count": 5,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "王向榮",
+      "category": "官員與人物",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "榮尼王",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "容倪王",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [],
+      "note": "口語為英文名 Ronny Wang"
+    },
+    {
+      "term": "大谷翔平",
+      "category": "官員與人物",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "立法院",
+      "category": "機關與組織",
+      "correctInOld": 90,
+      "correctInNew": 86,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "立華院",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "立法員",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-nusc-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-05-ep277",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-05-ep281",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2025-03-14-sports-agency-chief-visit",
+        "2025-05-08-university-act-amendment-student-proposals",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "行政院",
+      "category": "機關與組織",
+      "correctInOld": 225,
+      "correctInNew": 216,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "型政院",
+          "count": 13,
+          "contextual": false
+        },
+        {
+          "text": "行正院",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "刑政院",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-05-ep281",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2025-03-14-sports-agency-chief-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-01-29-cy-property-declaration-system-dispute",
+        "2026-04-30-national-security-and-freedom-of-speech",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "數發部",
+      "category": "機關與組織",
+      "correctInOld": 51,
+      "correctInNew": 27,
+      "wrongInOld": [
+        {
+          "text": "蘇發部",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "蘇發布",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "蘇布",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "蘇阿富",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "速發佈",
+          "count": 8,
+          "contextual": false
+        },
+        {
+          "text": "司法部",
+          "count": 5,
+          "contextual": true
+        },
+        {
+          "text": "書發部",
+          "count": 4,
+          "contextual": false
+        },
+        {
+          "text": "速發部",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "訴法部",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "駐法部",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "數發佈",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "促發布",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-03-07-nstc-minister-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "國科會",
+      "category": "機關與組織",
+      "correctInOld": 58,
+      "correctInNew": 60,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "國各會",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "國際科會",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2024-12-12-nusc-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2025-03-14-sports-agency-chief-visit",
+        "2025-04-24-itri-mohw-health-standards-project-clarification",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "衛福部",
+      "category": "機關與組織",
+      "correctInOld": 38,
+      "correctInNew": 24,
+      "wrongInOld": [
+        {
+          "text": "衛服部",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "微服務",
+          "count": 3,
+          "contextual": true
+        },
+        {
+          "text": "外務部",
+          "count": 2,
+          "contextual": true
+        },
+        {
+          "text": "未服務",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "魏福部",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "未服部",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "胃腹部",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-04-24-itri-mohw-health-standards-project-clarification",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "金管會",
+      "category": "機關與組織",
+      "correctInOld": 100,
+      "correctInNew": 40,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "經管會",
+          "count": 27,
+          "contextual": false
+        },
+        {
+          "text": "今晚會",
+          "count": 8,
+          "contextual": true
+        },
+        {
+          "text": "儘管會",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-03-05-ep281",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-29-cy-property-declaration-system-dispute",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "核安會",
+      "category": "機關與組織",
+      "correctInOld": 25,
+      "correctInNew": 18,
+      "wrongInOld": [
+        {
+          "text": "河岸會",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "何浩慧",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "和安會",
+          "count": 8,
+          "contextual": false
+        },
+        {
+          "text": "可安會",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-12-12-nusc-1st",
+        "2025-03-07-nuclear-safety-chair-visit"
+      ]
+    },
+    {
+      "term": "NCC",
+      "category": "機關與組織",
+      "correctInOld": 25,
+      "correctInNew": 24,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-02-10-ncc-1st-750"
+      ]
+    },
+    {
+      "term": "中研院",
+      "category": "機關與組織",
+      "correctInOld": 11,
+      "correctInNew": 12,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "眾議院",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2025-03-14-president-of-academia-sinica-visit"]
+    },
+    {
+      "term": "工研院",
+      "category": "機關與組織",
+      "correctInOld": 0,
+      "correctInNew": 3,
+      "wrongInOld": [
+        {
+          "text": "公研院",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "公業院",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-04-24-itri-mohw-health-standards-project-clarification"
+      ]
+    },
+    {
+      "term": "車安中心",
+      "category": "機關與組織",
+      "correctInOld": 14,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "車案中心",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "治安中心",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "車山中心",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"]
+    },
+    {
+      "term": "央行",
+      "category": "機關與組織",
+      "correctInOld": 67,
+      "correctInNew": 75,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-05-ep281",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "教育部",
+      "category": "機關與組織",
+      "correctInOld": 63,
+      "correctInNew": 57,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-02-05-ep277",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2025-05-08-university-act-amendment-student-proposals",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "文化部",
+      "category": "機關與組織",
+      "correctInOld": 21,
+      "correctInNew": 24,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit"
+      ]
+    },
+    {
+      "term": "體育署",
+      "category": "機關與組織",
+      "correctInOld": 10,
+      "correctInNew": 8,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-14-sports-agency-chief-visit",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "證期局",
+      "category": "機關與組織",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "政企局",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-13-bitcoin-reserve-forum-media-interview"]
+    },
+    {
+      "term": "高教司",
+      "category": "機關與組織",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "高教師",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2025-05-08-university-act-amendment-student-proposals"]
+    },
+    {
+      "term": "國防部",
+      "category": "機關與組織",
+      "correctInOld": 52,
+      "correctInNew": 44,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2025-03-14-sports-agency-chief-visit"
+      ]
+    },
+    {
+      "term": "資安院",
+      "category": "機關與組織",
+      "correctInOld": 12,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "治安院",
+          "count": 7,
+          "contextual": false
+        },
+        {
+          "text": "自安院",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2024-03-21-moda-audrey-2nd-podcast"]
+    },
+    {
+      "term": "朝野",
+      "category": "機關與組織",
+      "correctInOld": 3,
+      "correctInNew": 6,
+      "wrongInOld": [
+        {
+          "text": "草野",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "黨團",
+      "category": "機關與組織",
+      "correctInOld": 35,
+      "correctInNew": 30,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-07-nuclear-safety-chair-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2025-05-08-university-act-amendment-student-proposals",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "召委",
+      "category": "機關與組織",
+      "correctInOld": 23,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "招委",
+          "count": 10,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-07-nuclear-safety-chair-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2026-04-30-national-security-and-freedom-of-speech",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ],
+      "note": "召集委員"
+    },
+    {
+      "term": "總召",
+      "category": "機關與組織",
+      "correctInOld": 18,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "總招",
+          "count": 9,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-14-president-of-academia-sinica-visit"],
+      "note": "黨團總召集人"
+    },
+    {
+      "term": "主委",
+      "category": "機關與組織",
+      "correctInOld": 159,
+      "correctInNew": 142,
+      "wrongInOld": [
+        {
+          "text": "諸位",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "諸位",
+          "count": 13,
+          "contextual": true
+        },
+        {
+          "text": "柱偉",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "竹偉",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2024-12-12-nusc-1st",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-05-ep281",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-07-nuclear-safety-chair-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "提案人",
+      "category": "機關與組織",
+      "correctInOld": 17,
+      "correctInNew": 9,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "天人",
+          "count": 5,
+          "contextual": true
+        },
+        {
+          "text": "天安人",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "連署人",
+      "category": "機關與組織",
+      "correctInOld": 16,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "聯署人",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "連屬人",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "聯熟人",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-02-10-ncc-1st-750",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "KeSPA",
+      "category": "機關與組織",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "kaspra",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "RDW",
+      "category": "機關與組織",
+      "correctInOld": 13,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "rdtw",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "rtw",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "dw",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"]
+    },
+    {
+      "term": "TCMV",
+      "category": "機關與組織",
+      "correctInOld": 3,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "tcmd",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"]
+    },
+    {
+      "term": "UNECE",
+      "category": "機關與組織",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "unec",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"]
+    },
+    {
+      "term": "FATF",
+      "category": "機關與組織",
+      "correctInOld": 3,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "逐字稿",
+      "category": "立法與預算用語",
+      "correctInOld": 5,
+      "correctInNew": 4,
+      "wrongInOld": [
+        {
+          "text": "主旨稿",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "主字稿",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "組織稿",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "組織稿",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "自稿",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-nuclear-safety-chair-visit",
+        "2025-05-08-university-act-amendment-student-proposals",
+        "2026-01-29-cy-property-declaration-system-dispute",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "洗錢防制法",
+      "category": "立法與預算用語",
+      "correctInOld": 20,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "洗錢防治法",
+          "count": 17,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "防制",
+      "category": "立法與預算用語",
+      "correctInOld": 42,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "防治",
+          "count": 36,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"],
+      "note": "洗錢「防制」法；災害、疾病才用「防治」"
+    },
+    {
+      "term": "財劃法",
+      "category": "立法與預算用語",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "財華華",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "財化法",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "統刪",
+      "category": "立法與預算用語",
+      "correctInOld": 12,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "統三",
+          "count": 5,
+          "contextual": false
+        },
+        {
+          "text": "統山",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "土山",
+          "count": 1,
+          "contextual": true
+        },
+        {
+          "text": "捅山",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-06-education-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit"
+      ],
+      "note": "與「通刪」並存，建議擇一統一"
+    },
+    {
+      "term": "統凍",
+      "category": "立法與預算用語",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "捅洞",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-06-education-minister-visit"]
+    },
+    {
+      "term": "通刪",
+      "category": "立法與預算用語",
+      "correctInOld": 4,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "通山",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2025-03-14-president-of-academia-sinica-visit"],
+      "note": "與「統刪」並存，建議擇一統一"
+    },
+    {
+      "term": "流用",
+      "category": "立法與預算用語",
+      "correctInOld": 17,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "留用",
+          "count": 8,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2025-02-10-ncc-1st-750",
+        "2025-03-14-president-of-academia-sinica-visit"
+      ],
+      "note": "預算法用語，科目間「流用」"
+    },
+    {
+      "term": "動支",
+      "category": "立法與預算用語",
+      "correctInOld": 5,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "動資",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-14-president-of-academia-sinica-visit"]
+    },
+    {
+      "term": "解凍",
+      "category": "立法與預算用語",
+      "correctInOld": 52,
+      "correctInNew": 48,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "結凍",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2025-02-10-ncc-1st-750",
+        "2025-03-06-education-minister-visit",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2025-03-14-sports-agency-chief-visit",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "質詢",
+      "category": "立法與預算用語",
+      "correctInOld": 46,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "諮詢",
+          "count": 30,
+          "contextual": true
+        },
+        {
+          "text": "執詢",
+          "count": 7,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2024-12-12-nusc-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-06-education-minister-visit",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2025-04-24-itri-mohw-health-standards-project-clarification",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ],
+      "note": "立委對官員為「質詢」；一般請教才是「諮詢」"
+    },
+    {
+      "term": "擬具",
+      "category": "立法與預算用語",
+      "correctInOld": 9,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "凝聚",
+          "count": 3,
+          "contextual": true
+        },
+        {
+          "text": "擬據",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "爰擬",
+      "category": "立法與預算用語",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "章名",
+      "category": "立法與預算用語",
+      "correctInOld": 26,
+      "correctInNew": 6,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "張明",
+          "count": 12,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "節名",
+      "category": "立法與預算用語",
+      "correctInOld": 8,
+      "correctInNew": 4,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "結明",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "目名",
+      "category": "立法與預算用語",
+      "correctInOld": 4,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "牧民",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "子法",
+      "category": "立法與預算用語",
+      "correctInOld": 68,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "執法",
+          "count": 56,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ],
+      "note": "授權訂定的子法，不是執法"
+    },
+    {
+      "term": "訂定",
+      "category": "立法與預算用語",
+      "correctInOld": 58,
+      "correctInNew": 10,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-02-10-ncc-1st-750",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "定之",
+      "category": "立法與預算用語",
+      "correctInOld": 71,
+      "correctInNew": 37,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "定資",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-04-30-national-security-and-freedom-of-speech",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "始得",
+      "category": "立法與預算用語",
+      "correctInOld": 4,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "使得",
+          "count": 4,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "俾利",
+      "category": "立法與預算用語",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "核備",
+      "category": "立法與預算用語",
+      "correctInOld": 22,
+      "correctInNew": 19,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "河背",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "合備",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "不予採納",
+      "category": "立法與預算用語",
+      "correctInOld": 28,
+      "correctInNew": 30,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "附帶決議",
+      "category": "立法與預算用語",
+      "correctInOld": 150,
+      "correctInNew": 123,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "附帶意見",
+          "count": 10,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "修正動議",
+      "category": "立法與預算用語",
+      "correctInOld": 39,
+      "correctInNew": 30,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "修正東議",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "修正東西",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "罪質",
+      "category": "立法與預算用語",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "最值",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "態樣",
+      "category": "立法與預算用語",
+      "correctInOld": 4,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "太陽",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2025-02-10-ncc-1st-750",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "扞格",
+      "category": "立法與預算用語",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "漢格",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "衡平",
+      "category": "立法與預算用語",
+      "correctInOld": 2,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "恆平",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "屆期",
+      "category": "立法與預算用語",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "借期",
+          "count": 2,
+          "contextual": true
+        },
+        {
+          "text": "借其",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "施行",
+      "category": "立法與預算用語",
+      "correctInOld": 30,
+      "correctInNew": 27,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "實行",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2025-02-10-ncc-1st-750",
+        "2025-05-08-university-act-amendment-student-proposals",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "基本法",
+      "category": "立法與預算用語",
+      "correctInOld": 120,
+      "correctInNew": 113,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "積分法",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-10-npr-reporter-interview",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "新住民基本法",
+      "category": "立法與預算用語",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "新著名基本法",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "人工智慧基本法",
+      "category": "立法與預算用語",
+      "correctInOld": 15,
+      "correctInNew": 13,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "人工智慧積分法",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "AI基本法",
+      "category": "立法與預算用語",
+      "correctInOld": 59,
+      "correctInNew": 54,
+      "wrongInOld": [
+        {
+          "text": "ar基本法",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "aig判法",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-10-ncc-1st-750",
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-10-npr-reporter-interview",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "個資法",
+      "category": "立法與預算用語",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "電子簽章法",
+      "category": "立法與預算用語",
+      "correctInOld": 14,
+      "correctInNew": 34,
+      "wrongInOld": [
+        {
+          "text": "電子現象法",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "電子現場法",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "雙首長制",
+      "category": "立法與預算用語",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "雙手掌治",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "副署",
+      "category": "立法與預算用語",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "附屬",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "三讀",
+      "category": "立法與預算用語",
+      "correctInOld": 35,
+      "correctInNew": 32,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "三獨",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2025-03-14-president-of-academia-sinica-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-01-29-cy-property-declaration-system-dispute",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "折衷",
+      "category": "立法與預算用語",
+      "correctInOld": 6,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "折中",
+          "count": 6,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ],
+      "note": "折中也通，此處統一用字"
+    },
+    {
+      "term": "虛擬資產",
+      "category": "金融與虛擬資產",
+      "correctInOld": 352,
+      "correctInNew": 341,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-05-ep281",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "比特幣",
+      "category": "金融與虛擬資產",
+      "correctInOld": 101,
+      "correctInNew": 100,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-02-05-ep277",
+        "2025-03-05-ep281",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "穩定幣",
+      "category": "金融與虛擬資產",
+      "correctInOld": 163,
+      "correctInNew": 137,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-11-ubi-taiwan-1st",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "迷因幣",
+      "category": "金融與虛擬資產",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2025-03-13-bitcoin-reserve-forum-media-interview"]
+    },
+    {
+      "term": "幣圈",
+      "category": "金融與虛擬資產",
+      "correctInOld": 2,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-05-ep281",
+        "2025-03-13-bitcoin-reserve-forum-media-interview"
+      ]
+    },
+    {
+      "term": "VASP",
+      "category": "金融與虛擬資產",
+      "correctInOld": 21,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "vsp",
+          "count": 6,
+          "contextual": false
+        },
+        {
+          "text": "vsb",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "vespa",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "DeFi",
+      "category": "金融與虛擬資產",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "defy",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-13-bitcoin-reserve-forum-media-interview"]
+    },
+    {
+      "term": "KOL",
+      "category": "金融與虛擬資產",
+      "correctInOld": 7,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "koyo",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "MiCA",
+      "category": "金融與虛擬資產",
+      "correctInOld": 5,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "USDT",
+      "category": "金融與虛擬資產",
+      "correctInOld": 6,
+      "correctInNew": 6,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-05-ep281",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "USDC",
+      "category": "金融與虛擬資產",
+      "correctInOld": 5,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "CYBAVO",
+      "category": "金融與虛擬資產",
+      "correctInOld": 2,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2025-03-13-bitcoin-reserve-forum-media-interview"]
+    },
+    {
+      "term": "電支",
+      "category": "金融與虛擬資產",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "墊資",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "保管",
+      "category": "金融與虛擬資產",
+      "correctInOld": 50,
+      "correctInNew": 39,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "孳息",
+      "category": "金融與虛擬資產",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "資息",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-03-legislative-review-virtual-asset-service-act"]
+    },
+    {
+      "term": "沙盒",
+      "category": "金融與虛擬資產",
+      "correctInOld": 39,
+      "correctInNew": 34,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "沙河",
+          "count": 3,
+          "contextual": true
+        },
+        {
+          "text": "沙和",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-12-11-ubi-taiwan-1st",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "級距",
+      "category": "金融與虛擬資產",
+      "correctInOld": 4,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "幾聚",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "集聚",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2024-12-11-ubi-taiwan-1st"]
+    },
+    {
+      "term": "複利",
+      "category": "金融與虛擬資產",
+      "correctInOld": 0,
+      "correctInNew": 2,
+      "wrongInOld": [
+        {
+          "text": "負力",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2024-12-11-ubi-taiwan-1st"]
+    },
+    {
+      "term": "涓滴",
+      "category": "金融與虛擬資產",
+      "correctInOld": 0,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "捐遞",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2025-02-05-ep277"]
+    },
+    {
+      "term": "無條件基本收入",
+      "category": "金融與虛擬資產",
+      "correctInOld": 2,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2024-12-11-ubi-taiwan-1st", "2025-02-05-ep277"]
+    },
+    {
+      "term": "UBI",
+      "category": "金融與虛擬資產",
+      "correctInOld": 96,
+      "correctInNew": 84,
+      "wrongInOld": [
+        {
+          "text": "eubi",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "yobi",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "yubi",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "uba",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "upi",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "uvi",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "ub",
+          "count": 2,
+          "contextual": true
+        },
+        {
+          "text": "abiubi",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "uubi",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "ubr",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-12-11-ubi-taiwan-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-05-ep277",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "UHI",
+      "category": "金融與虛擬資產",
+      "correctInOld": 3,
+      "correctInNew": 3,
+      "wrongInOld": [
+        {
+          "text": "ushi",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2025-02-05-ep277"]
+    },
+    {
+      "term": "Worldcoin",
+      "category": "金融與虛擬資產",
+      "correctInOld": 2,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "wallcoin",
+          "count": 4,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "沃coin",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2024-12-11-ubi-taiwan-1st"]
+    },
+    {
+      "term": "Vitalik",
+      "category": "金融與虛擬資產",
+      "correctInOld": 4,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-03-13-bitcoin-reserve-forum-media-interview"
+      ]
+    },
+    {
+      "term": "激進市場",
+      "category": "金融與虛擬資產",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "基金市場",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2024-12-11-ubi-taiwan-1st"],
+      "note": "Radical Markets，舊稿同時出現「基進」"
+    },
+    {
+      "term": "基進",
+      "category": "金融與虛擬資產",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "基金",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2024-12-11-ubi-taiwan-1st"],
+      "note": "書名《基進市場》語境待與出版名確認"
+    },
+    {
+      "term": "NFT",
+      "category": "金融與虛擬資產",
+      "correctInOld": 5,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-03-05-ep281",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "Web3",
+      "category": "金融與虛擬資產",
+      "correctInOld": 11,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "web三",
+          "count": 11,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "零知識",
+      "category": "金融與虛擬資產",
+      "correctInOld": 0,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "靈芝士",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2024-03-21-moda-audrey-2nd-podcast"]
+    },
+    {
+      "term": "生成式",
+      "category": "AI與資訊",
+      "correctInOld": 5,
+      "correctInNew": 7,
+      "wrongInOld": [
+        {
+          "text": "深層次",
+          "count": 2,
+          "contextual": true
+        },
+        {
+          "text": "生存式",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "生成是",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-12-pccu-interview-ai"
+      ]
+    },
+    {
+      "term": "ChatGPT",
+      "category": "AI與資訊",
+      "correctInOld": 10,
+      "correctInNew": 14,
+      "wrongInOld": [
+        {
+          "text": "chadgpt",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-12-pccu-interview-ai",
+        "2025-02-05-ep277",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "OpenAI",
+      "category": "AI與資訊",
+      "correctInOld": 4,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-02-05-ep277",
+        "2025-03-07-culture-minister-visit"
+      ]
+    },
+    {
+      "term": "ElevenLabs",
+      "category": "AI與資訊",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "11labs",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [],
+      "note": "舊稿作 11 Labs"
+    },
+    {
+      "term": "Mistral",
+      "category": "AI與資訊",
+      "correctInOld": 0,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "nistro",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2024-12-12-pccu-interview-ai"]
+    },
+    {
+      "term": "Claude",
+      "category": "AI與資訊",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "cloud",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "Gemini",
+      "category": "AI與資訊",
+      "correctInOld": 3,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "DeepSeek",
+      "category": "AI與資訊",
+      "correctInOld": 3,
+      "correctInNew": 4,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-07-culture-minister-visit",
+        "2025-03-07-nstc-minister-visit",
+        "2025-03-10-npr-reporter-interview",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "NVIDIA",
+      "category": "AI與資訊",
+      "correctInOld": 5,
+      "correctInNew": 4,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "Palantir",
+      "category": "AI與資訊",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2025-03-07-culture-minister-visit"]
+    },
+    {
+      "term": "AlphaGo",
+      "category": "AI與資訊",
+      "correctInOld": 2,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "蒸餾",
+      "category": "AI與資訊",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "爭六",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "真六",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "開源",
+      "category": "AI與資訊",
+      "correctInOld": 21,
+      "correctInNew": 17,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2024-12-12-pccu-interview-ai",
+        "2025-04-24-itri-mohw-health-standards-project-clarification",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "資安",
+      "category": "AI與資訊",
+      "correctInOld": 60,
+      "correctInNew": 15,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "治安",
+          "count": 34,
+          "contextual": true
+        },
+        {
+          "text": "自安",
+          "count": 6,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2025-03-13-bitcoin-reserve-forum-media-interview",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "簽章",
+      "category": "AI與資訊",
+      "correctInOld": 73,
+      "correctInNew": 141,
+      "wrongInOld": [
+        {
+          "text": "現象",
+          "count": 3,
+          "contextual": true
+        },
+        {
+          "text": "千丈",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "千張",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "千章",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-05-09-ncdr-nat-cell-1st",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "虹膜",
+      "category": "AI與資訊",
+      "correctInOld": 0,
+      "correctInNew": 5,
+      "wrongInOld": [
+        {
+          "text": "紅魔",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "紅膜",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st"
+      ]
+    },
+    {
+      "term": "音檔",
+      "category": "AI與資訊",
+      "correctInOld": 1,
+      "correctInNew": 3,
+      "wrongInOld": [
+        {
+          "text": "英黨",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2024-12-12-pccu-interview-ai"]
+    },
+    {
+      "term": "檢核",
+      "category": "AI與資訊",
+      "correctInOld": 7,
+      "correctInNew": 9,
+      "wrongInOld": [
+        {
+          "text": "減和",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-05-09-ncdr-nat-cell-1st"
+      ]
+    },
+    {
+      "term": "稽核",
+      "category": "AI與資訊",
+      "correctInOld": 6,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "積核",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "打詐",
+      "category": "AI與資訊",
+      "correctInOld": 17,
+      "correctInNew": 14,
+      "wrongInOld": [
+        {
+          "text": "打炸",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "打砸",
+          "count": 4,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-03-05-ep281",
+        "2025-03-07-nstc-minister-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "沙龍",
+      "category": "AI與資訊",
+      "correctInOld": 0,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "salon",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2025-02-05-ep277"]
+    },
+    {
+      "term": "矽谷",
+      "category": "AI與資訊",
+      "correctInOld": 8,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "戲股",
+          "count": 3,
+          "contextual": false
+        },
+        {
+          "text": "細股",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "系股",
+          "count": 1,
+          "contextual": false
+        },
+        {
+          "text": "西谷",
+          "count": 1,
+          "contextual": true
+        },
+        {
+          "text": "細骨",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-02-05-ep277",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "LawTrace",
+      "category": "AI與資訊",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "lowtrace",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "g0v",
+      "category": "AI與資訊",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "CQL",
+      "category": "AI與資訊",
+      "correctInOld": 9,
+      "correctInNew": 7,
+      "wrongInOld": [
+        {
+          "text": "sql",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-04-24-itri-mohw-health-standards-project-clarification"
+      ],
+      "note": "與 SQL 為不同語言，兩版互相聽錯，逐處確認"
+    },
+    {
+      "term": "SQL",
+      "category": "AI與資訊",
+      "correctInOld": 5,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "cql",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2025-04-24-itri-mohw-health-standards-project-clarification"
+      ],
+      "note": "與 CQL 為不同語言，兩版互相聽錯，逐處確認"
+    },
+    {
+      "term": "FHIR",
+      "category": "AI與資訊",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": []
+    },
+    {
+      "term": "GitHub",
+      "category": "AI與資訊",
+      "correctInOld": 8,
+      "correctInNew": 7,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-04-24-itri-mohw-health-standards-project-clarification",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "程式碼",
+      "category": "AI與資訊",
+      "correctInOld": 14,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "城市碼",
+          "count": 12,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2025-03-05-ep281",
+        "2025-04-24-itri-mohw-health-standards-project-clarification",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "電商",
+      "category": "AI與資訊",
+      "correctInOld": 14,
+      "correctInNew": 14,
+      "wrongInOld": [
+        {
+          "text": "店上",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2025-02-10-ncc-1st-750",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "巨集",
+      "category": "AI與資訊",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "聚集",
+          "count": 3,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-01-10-business-next-2026-taiwan-ai-act-juchunko"]
+    },
+    {
+      "term": "Podcast",
+      "category": "AI與資訊",
+      "correctInOld": 8,
+      "correctInNew": 6,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "pocket",
+          "count": 2,
+          "contextual": true
+        },
+        {
+          "text": "pockets",
+          "count": 1,
+          "contextual": true
+        },
+        {
+          "text": "packets",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-02-05-ep277",
+        "2025-03-07-culture-minister-visit",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko"
+      ]
+    },
+    {
+      "term": "Vision",
+      "category": "AI與資訊",
+      "correctInOld": 9,
+      "correctInNew": 9,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-03-01-press-conf-2024-03-01",
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-03-10-npr-reporter-interview"
+      ]
+    },
+    {
+      "term": "核電廠",
+      "category": "能源與災防",
+      "correctInOld": 13,
+      "correctInNew": 15,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-12-nusc-1st",
+        "2025-03-07-nuclear-safety-chair-visit"
+      ]
+    },
+    {
+      "term": "除役",
+      "category": "能源與災防",
+      "correctInOld": 1,
+      "correctInNew": 3,
+      "wrongInOld": [
+        {
+          "text": "廚藝",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-12-nusc-1st",
+        "2025-03-07-nuclear-safety-chair-visit"
+      ]
+    },
+    {
+      "term": "延役",
+      "category": "能源與災防",
+      "correctInOld": 8,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "研議",
+          "count": 6,
+          "contextual": true
+        },
+        {
+          "text": "演繹",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2024-12-12-nusc-1st"],
+      "note": "與「研議」同音，核電語境才取代"
+    },
+    {
+      "term": "核廢料",
+      "category": "能源與災防",
+      "correctInOld": 11,
+      "correctInNew": 16,
+      "wrongInOld": [
+        {
+          "text": "核廢掉",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [
+        "2024-12-12-nusc-1st",
+        "2025-03-07-nuclear-safety-chair-visit"
+      ]
+    },
+    {
+      "term": "SMR",
+      "category": "能源與災防",
+      "correctInOld": 8,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "sm",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2024-12-12-nusc-1st",
+        "2025-03-07-nuclear-safety-chair-visit"
+      ]
+    },
+    {
+      "term": "輻射",
+      "category": "能源與災防",
+      "correctInOld": 1,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2025-03-07-nuclear-safety-chair-visit"]
+    },
+    {
+      "term": "放射性",
+      "category": "能源與災防",
+      "correctInOld": 0,
+      "correctInNew": 1,
+      "wrongInOld": [
+        {
+          "text": "方式性",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": ["2025-03-07-nuclear-safety-chair-visit"]
+    },
+    {
+      "term": "淨零",
+      "category": "能源與災防",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "近鄰",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2024-12-12-nusc-1st", "2025-03-06-education-minister-visit"]
+    },
+    {
+      "term": "韌性",
+      "category": "能源與災防",
+      "correctInOld": 13,
+      "correctInNew": 12,
+      "wrongInOld": [
+        {
+          "text": "任性",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "wrongInNew": [
+        {
+          "text": "任性",
+          "count": 2,
+          "contextual": true
+        }
+      ],
+      "speeches": [
+        "2024-03-21-moda-audrey-2nd-podcast",
+        "2024-12-11-ubi-taiwan-1st",
+        "2025-03-05-ep281",
+        "2026-04-30-national-security-and-freedom-of-speech",
+        "2026-06-03-legislative-review-virtual-asset-service-act"
+      ]
+    },
+    {
+      "term": "CBS",
+      "category": "能源與災防",
+      "correctInOld": 11,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "cps",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2024-05-09-ncdr-nat-cell-1st"]
+    },
+    {
+      "term": "CBE",
+      "category": "能源與災防",
+      "correctInOld": 2,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "cve",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2024-05-09-ncdr-nat-cell-1st"]
+    },
+    {
+      "term": "FSD",
+      "category": "交通與通訊",
+      "correctInOld": 29,
+      "correctInNew": 25,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "fcfd",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "Waymo",
+      "category": "交通與通訊",
+      "correctInOld": 4,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-02-05-ep277",
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "Level2",
+      "category": "交通與通訊",
+      "correctInOld": 5,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "leveltwo",
+          "count": 4,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ],
+      "note": "寫成 Level 2"
+    },
+    {
+      "term": "Level3",
+      "category": "交通與通訊",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "levelthree",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": [
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ],
+      "note": "寫成 Level 3"
+    },
+    {
+      "term": "R171",
+      "category": "交通與通訊",
+      "correctInOld": 0,
+      "correctInNew": 0,
+      "wrongInOld": [
+        {
+          "text": "e171",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "wrongInNew": [],
+      "speeches": [],
+      "note": "聯合國第 171 號規則（DCAS），舊稿誤作 E171"
+    },
+    {
+      "term": "自駕",
+      "category": "交通與通訊",
+      "correctInOld": 13,
+      "correctInNew": 13,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2026-01-10-business-next-2026-taiwan-ai-act-juchunko",
+        "2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"
+      ]
+    },
+    {
+      "term": "射頻",
+      "category": "交通與通訊",
+      "correctInOld": 19,
+      "correctInNew": 13,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "社平",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "型錄",
+      "category": "交通與通訊",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "行路",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "切結",
+      "category": "交通與通訊",
+      "correctInOld": 4,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "契機",
+          "count": 1,
+          "contextual": true
+        },
+        {
+          "text": "竊捷不",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-02-05-ep277", "2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "滑鼠",
+      "category": "交通與通訊",
+      "correctInOld": 9,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "華鼠",
+          "count": 2,
+          "contextual": false
+        },
+        {
+          "text": "華數",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "大宗",
+      "category": "交通與通訊",
+      "correctInOld": 6,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "大中",
+          "count": 4,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "Handcarry",
+      "category": "交通與通訊",
+      "correctInOld": 5,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "hancarry",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "AirTag",
+      "category": "交通與通訊",
+      "correctInOld": 5,
+      "correctInNew": 5,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2025-02-10-ncc-1st-750"]
+    },
+    {
+      "term": "型式認證",
+      "category": "交通與通訊",
+      "correctInOld": 6,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "形式認證",
+          "count": 5,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-02-10-ncc-1st-750"],
+      "note": "車輛、器材法規用「型式」"
+    },
+    {
+      "term": "適路性",
+      "category": "交通與通訊",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-10-taiwan-autonomous-driving-fsd-review-discussion"]
+    },
+    {
+      "term": "學測",
+      "category": "教育與運動",
+      "correctInOld": 7,
+      "correctInNew": 3,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "協策",
+          "count": 2,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-06-education-minister-visit"]
+    },
+    {
+      "term": "學制",
+      "category": "教育與運動",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "鞋子",
+          "count": 1,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2025-03-06-education-minister-visit"]
+    },
+    {
+      "term": "少子化",
+      "category": "教育與運動",
+      "correctInOld": 1,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "草紙化",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2025-03-06-education-minister-visit"]
+    },
+    {
+      "term": "退役",
+      "category": "教育與運動",
+      "correctInOld": 6,
+      "correctInNew": 6,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "免役",
+      "category": "教育與運動",
+      "correctInOld": 5,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "免疫",
+          "count": 4,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "補充役",
+      "category": "教育與運動",
+      "correctInOld": 2,
+      "correctInNew": 1,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2025-03-14-sports-agency-chief-visit"]
+    },
+    {
+      "term": "乙組",
+      "category": "教育與運動",
+      "correctInOld": 3,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "遺囑",
+          "count": 3,
+          "contextual": true
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "甲組",
+      "category": "教育與運動",
+      "correctInOld": 2,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "Faker",
+      "category": "教育與運動",
+      "correctInOld": 5,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "飛客",
+          "count": 3,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "電競",
+      "category": "教育與運動",
+      "correctInOld": 175,
+      "correctInNew": 181,
+      "wrongInOld": [],
+      "wrongInNew": [],
+      "speeches": [
+        "2025-03-14-sports-agency-chief-visit",
+        "2025-09-30-minister-lee-yang-visits-legislator-ke-ju-chun-on-sports-development",
+        "2026-06-11-dinter-esports-promotion-act-taiwan"
+      ]
+    },
+    {
+      "term": "MLB",
+      "category": "教育與運動",
+      "correctInOld": 3,
+      "correctInNew": 2,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "mlob",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    },
+    {
+      "term": "甲子園",
+      "category": "教育與運動",
+      "correctInOld": 2,
+      "correctInNew": 0,
+      "wrongInOld": [],
+      "wrongInNew": [
+        {
+          "text": "夾子園",
+          "count": 1,
+          "contextual": false
+        }
+      ],
+      "speeches": ["2026-06-11-dinter-esports-promotion-act-taiwan"]
+    }
+  ]
+}
