@@ -113,4 +113,4 @@ pnpm run deploy
 
 ## 授權
 
-程式碼採用 [MIT 授權](https://github.com/DrJuChunKoO/TransPal/blob/legacy/LICENSE)。
+程式碼採用 [MIT 授權](LICENSE)。
