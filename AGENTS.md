@@ -33,6 +33,17 @@ The project uses shadcn/ui with the **Base UI** primitive library and the `rhea`
 - **Exception — accents:** `rhea` is a monochrome palette, so `primary` is near-black. Blue (links, info, CTAs), yellow/amber (warnings) and green (success) are kept as raw Tailwind colours on purpose; do not remap them to `primary`. `Avatar.astro`'s per-speaker colour palette is data-driven — leave it alone.
 - **`prose-tight`:** the custom `@utility` in `global.css` that collapses typography margins. Use it for markdown rendered inside narrow surfaces (e.g. chat bubbles).
 
+### 1.2 Visual Design
+
+The site shares its look with juchunko.com: TikTok Sans with Noto Sans TC, warm stone neutrals, pill buttons, hairline borders, and few words.
+
+- **Layout:** wrap a page in the `page` utility. Use `split` for rows that put "when" or "who" in the narrow left column and the content in the wide one. Use `halo` for the hover and focus outline of links and buttons.
+- **Voice map:** the bars that show who speaks when. 葛如鈞 goes up, everyone else goes down, and every bar stands for the same amount of text. The logic is in `src/utils/conversation.ts`. Use `VoiceStrip.astro` for a static strip and `VoiceMap.tsx` for one the reader can click. The share image (`OGImageTemplate.tsx`) reads the map from the built page, so keep the `voice`, `voice-legislator` and `voice-others` class names.
+- **Paragraphs:** `flowParagraphs()` joins short transcript items into paragraphs. Every item keeps its own `id`, because search results, the voice map and playback link to it.
+- **Titles:** render conversation titles with `TitleText.astro`, so that Chinese words do not break across lines.
+- **Inline text:** Astro keeps line breaks between tags as spaces, which show up between Chinese characters. Build such text as one string, as `TimedText.astro` does.
+- **Icons:** never put `opacity` on a stroke icon. Overlapping strokes get darker. Use an opaque colour token.
+
 ### 2. TypeScript & Types
 
 - **Strict Typing:** Always use TypeScript. Avoid `any`. Use unknown and narrowing where appropriate.
