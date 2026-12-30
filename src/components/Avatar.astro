@@ -116,28 +116,26 @@ const avatarId = `avatar-${speakerName.replace(/[^a-zA-Z0-9]/g, "-")}-${Math.ran
   role="img"
   aria-label={`${speakerName} 的頭像`}
 >
-  {
-    avatarPath ? (
-      <img
-        src={avatarPath}
-        alt=""
-        role="presentation"
-        class="h-full w-full object-cover"
-        loading={priority ? "eager" : "lazy"}
-        decoding="async"
-        fetchpriority={priority ? "high" : "auto"}
-        onerror={`document.getElementById('${avatarId}').innerHTML = '<div class="w-full h-full ${backgroundColor} flex items-center justify-center text-white font-semibold ${textSizeClasses[size]}" role="presentation" aria-hidden="true">${initials}</div>'`}
-      />
-    ) : (
-      <div
-        class={`h-full w-full ${backgroundColor} flex items-center justify-center font-semibold text-white ${textSizeClasses[size]}`}
-        role="presentation"
-        aria-hidden="true"
-      >
-        {initials}
-      </div>
-    )
-  }
+  {avatarPath ? (
+    <img
+      src={avatarPath}
+      alt=""
+      role="presentation"
+      class="h-full w-full object-cover"
+      loading={priority ? "eager" : "lazy"}
+      decoding="async"
+      fetchpriority={priority ? "high" : "auto"}
+      onerror={`document.getElementById('${avatarId}').innerHTML = '<div class="w-full h-full ${backgroundColor} flex items-center justify-center text-white font-semibold ${textSizeClasses[size]}" role="presentation" aria-hidden="true">${initials}</div>'`}
+    />
+  ) : (
+    <div
+      class={`h-full w-full ${backgroundColor} flex items-center justify-center font-semibold text-white ${textSizeClasses[size]}`}
+      role="presentation"
+      aria-hidden="true"
+    >
+      {initials}
+    </div>
+  )}
 </div>
 
 <style>

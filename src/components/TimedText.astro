@@ -52,24 +52,22 @@ const paragraphHtml = (paragraph: SpeechContentItem[]) =>
 <div
   class="prose prose-sm prose-stone dark:prose-invert text-foreground prose-p:my-4 first:prose-p:mt-0 prose-h1:mt-6 prose-h1:mb-2 prose-h1:text-base prose-h2:mt-6 prose-h2:mb-2 prose-h2:text-base prose-h3:mt-5 prose-h3:mb-2 prose-h3:text-sm max-w-xl leading-[1.9] wrap-anywhere [&>*:first-child]:mt-0 [&>*:last-child]:mb-0"
 >
-  {
-    sections.map((section) => {
-      if (section.type === "markdown") {
-        const { id, text } = section.item;
-        const cue = spanCues(cuesOf(id) ?? []);
-        return (
-          <div
-            id={id}
-            data-message
-            data-start={cue?.[0]}
-            data-end={cue?.[1]}
-            set:html={processMarkdown(text)}
-          />
-        );
-      }
-      return flowParagraphs(section.items).map((paragraph) => (
-        <p set:html={paragraphHtml(paragraph)} />
-      ));
-    })
-  }
+  {sections.map((section) => {
+    if (section.type === "markdown") {
+      const { id, text } = section.item;
+      const cue = spanCues(cuesOf(id) ?? []);
+      return (
+        <div
+          id={id}
+          data-message
+          data-start={cue?.[0]}
+          data-end={cue?.[1]}
+          set:html={processMarkdown(text)}
+        />
+      );
+    }
+    return flowParagraphs(section.items).map((paragraph) => (
+      <p set:html={paragraphHtml(paragraph)} />
+    ));
+  })}
 </div>

@@ -14,31 +14,25 @@ const years = Map.groupBy(conversations, ({ speech }) =>
 );
 ---
 
-{
-  conversations.length === 0 && (
-    <p class="text-muted-foreground py-12">目前沒有對話</p>
-  )
-}
-{
-  [...years].map(([year, items]) => (
-    <section
-      class="split border-border border-t pt-6 pb-10 sm:pb-14"
-      aria-labelledby={`year-${year}`}
-    >
-      <h2
-        id={`year-${year}`}
-        class="pb-2 text-lg font-bold tracking-tight tabular-nums lg:sticky lg:top-[calc(var(--nav-height)+1.5rem)] lg:self-start lg:pt-4 lg:text-xl"
-      >
-        {year}
-      </h2>
-      <div>
-        {items.map((item) => (
-          <ConversationRow {...item} />
-        ))}
-      </div>
-    </section>
-  ))
-}
+{conversations.length === 0 && <p class="text-muted-foreground py-12">
+  目前沒有對話
+</p>}
+{[...years].map(([year, items]) => <section
+  class="split border-border border-t pt-6 pb-10 sm:pb-14"
+  aria-labelledby={`year-${year}`}
+>
+  <h2
+    id={`year-${year}`}
+    class="pb-2 text-lg font-bold tracking-tight tabular-nums lg:sticky lg:top-[calc(var(--nav-height)+1.5rem)] lg:self-start lg:pt-4 lg:text-xl"
+  >
+    {year}
+  </h2>
+  <div>
+    {items.map((item) => (
+      <ConversationRow {...item} />
+    ))}
+  </div>
+</section>)}
 
 <script>
   // The strip of the chosen conversation grows into the map on its page.

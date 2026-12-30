@@ -126,21 +126,20 @@ const metaOgDescription = truncatePlainText(
     />
 
     <!-- Structured Data -->
-    {
-      structuredData && (
-        <script
-          type="application/ld+json"
-          is:inline
-          set:html={JSON.stringify(structuredData)}
-        />
-      )
-    }
+    {structuredData && (
+      <script
+        type="application/ld+json"
+        is:inline
+        set:html={JSON.stringify(structuredData)}
+      />
+    )}
 
     <!-- Google tag (gtag.js) -->
     <script
       is:inline
       type="text/partytown"
-      src="https://www.googletagmanager.com/gtag/js?id=G-N8CTYQPL0W"></script>
+      src="https://www.googletagmanager.com/gtag/js?id=G-N8CTYQPL0W"
+    ></script>
     <script is:inline type="text/partytown">
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -168,9 +167,7 @@ const metaOgDescription = truncatePlainText(
     </main>
     <Footer />
     <ToasterHost client:load />
-    {
-      /* 150 KB of @font-face rules. Down here they do not delay the first paint. */
-    }
+    {/* 150 KB of @font-face rules. Down here they do not delay the first paint. */}
     <link rel="stylesheet" href={notoSansUrl} />
   </body>
 </html>

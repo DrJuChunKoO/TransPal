@@ -23,22 +23,18 @@ const links = [
     </p>
     <nav aria-label="頁腳導航">
       <ul class="-mx-2 flex flex-wrap items-center gap-x-2 text-xs">
-        {
-          links.map(({ href, label, external }) => (
-            <li>
-              <a
-                href={href}
-                target={external ? "_blank" : undefined}
-                rel={external ? "noopener noreferrer" : undefined}
-                aria-current={currentPath === href ? "page" : undefined}
-                class="halo text-muted-foreground hover:text-foreground aria-[current=page]:text-foreground flex min-h-11 items-center gap-1 rounded-lg px-2 transition-colors"
-              >
-                {label}
-                {external && <LucideArrowUpRight className="size-3.5" />}
-              </a>
-            </li>
-          ))
-        }
+        {links.map(({ href, label, external }) => <li>
+          <a
+            href={href}
+            target={external ? "_blank" : undefined}
+            rel={external ? "noopener noreferrer" : undefined}
+            aria-current={currentPath === href ? "page" : undefined}
+            class="halo text-muted-foreground hover:text-foreground aria-[current=page]:text-foreground flex min-h-11 items-center gap-1 rounded-lg px-2 transition-colors"
+          >
+            {label}
+            {external && <LucideArrowUpRight className="size-3.5" />}
+          </a>
+        </li>)}
       </ul>
     </nav>
   </div>

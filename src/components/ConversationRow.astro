@@ -33,14 +33,10 @@ const guests = guestLabel(speech.content);
     >
       <time datetime={date} class="tabular-nums">{formatMonthDay(date)}</time>
       {guests && <span>{guests}</span>}
-      {
-        recording && (
-          <span class="flex items-center gap-1.5">
-            <LucideHeadphones className="size-3.5" aria-label="錄音" />
-            {formatDuration(recording.duration)}
-          </span>
-        )
-      }
+      {recording && <span class="flex items-center gap-1.5">
+        <LucideHeadphones className="size-3.5" aria-label="錄音" />
+        {formatDuration(recording.duration)}
+      </span>}
     </p>
   </div>
   <VoiceStrip content={speech.content} class="h-10" />

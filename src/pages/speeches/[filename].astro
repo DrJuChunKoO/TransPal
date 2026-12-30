@@ -259,13 +259,12 @@ const neighbours = [
         <div
           class="text-muted-foreground mt-3 flex flex-wrap items-center gap-x-3"
         >
-          <time datetime={speech.info.date}>{formatDate(speech.info.date)}</time
+          <time datetime={speech.info.date}
+            >{formatDate(speech.info.date)}</time
           >
-          {
-            speech.info.time && (
-              <time datetime={speech.info.time}>{speech.info.time}</time>
-            )
-          }
+          {speech.info.time && <time datetime={speech.info.time}
+            >{speech.info.time}</time
+          >}
           <a
             href={`https://transpal-editor.juchunko.com/?file=${filename}`}
             target="_blank"
@@ -278,15 +277,13 @@ const neighbours = [
         </div>
 
         <div class="mt-6 flex flex-wrap items-center gap-2">
-          {
-            recording && (
-              <RecordingPlayer
-                client:load
-                source={recording.source}
-                duration={recording.duration}
-              />
-            )
-          }
+          {recording && (
+            <RecordingPlayer
+              client:load
+              source={recording.source}
+              duration={recording.duration}
+            />
+          )}
           <ShareButton
             client:load
             url={canonicalUrl}
@@ -300,67 +297,55 @@ const neighbours = [
             class="mt-8 flex flex-wrap gap-x-8 gap-y-4 text-sm"
             aria-label="發言者與發言比例"
           >
-            {
-              speakers.slice(0, MAX_SPEAKERS).map(({ name, share }) => (
-                <li class="flex items-center gap-2.5">
-                  <Avatar speakerName={name} size="sm" priority />
-                  <span class="font-medium">{names.get(name)}</span>
-                  <span class="text-muted-foreground tabular-nums">
-                    {share < 0.01 ? "<1%" : `${Math.round(share * 100)}%`}
-                  </span>
-                </li>
-              ))
-            }
-            {
-              speakers.length > MAX_SPEAKERS && (
-                <li class="text-muted-foreground flex items-center">
-                  另外 {speakers.length - MAX_SPEAKERS} 位
-                </li>
-              )
-            }
+            {speakers.slice(0, MAX_SPEAKERS).map(({ name, share }) => <li
+              class="flex items-center gap-2.5"
+            >
+              <Avatar speakerName={name} size="sm" priority />
+              <span class="font-medium">{names.get(name)}</span>
+              <span class="text-muted-foreground tabular-nums">
+                {share < 0.01 ? "<1%" : `${Math.round(share * 100)}%`}
+              </span>
+            </li>)}
+            {speakers.length > MAX_SPEAKERS && <li
+              class="text-muted-foreground flex items-center"
+            >
+              另外 {speakers.length - MAX_SPEAKERS} 位
+            </li>}
           </ul>
         </div>
       </header>
 
-      {
-        speech.info.description && (
-          <section
-            class="split border-border gap-y-4 border-t py-10 sm:py-12"
-            aria-labelledby="summary-heading"
-          >
-            <h2 id="summary-heading" class="text-base font-bold">
-              摘要
-            </h2>
-            <div class="max-w-xl wrap-anywhere">
-              <MarkdownContent
-                content={speech.info.description}
-                cacheKey={`speech-desc-${filename}`}
-              />
-            </div>
-          </section>
-        )
-      }
+      {speech.info.description && <section
+        class="split border-border gap-y-4 border-t py-10 sm:py-12"
+        aria-labelledby="summary-heading"
+      >
+        <h2 id="summary-heading" class="text-base font-bold">摘要</h2>
+        <div class="max-w-xl wrap-anywhere">
+          <MarkdownContent
+            content={speech.info.description}
+            cacheKey={`speech-desc-${filename}`}
+          />
+        </div>
+      </section>}
 
       <section
         class="border-border border-t py-6 sm:py-8"
         aria-labelledby="speech-content-heading"
       >
         <h2 id="speech-content-heading" class="sr-only">對話內容</h2>
-        {
-          speech.info.aiTranscribed && (
-            <div class="split py-4 sm:py-5">
-              <p class="text-muted-foreground flex max-w-xl flex-wrap gap-x-3 lg:col-start-2">
-                <span>逐字稿由 AI 轉錄，可能會有聽錯的情況。</span>
-                <a
-                  href="/edit-guide"
-                  class="hover:text-foreground underline underline-offset-4 transition-colors"
-                >
-                  協助修正
-                </a>
-              </p>
-            </div>
-          )
-        }
+        {speech.info.aiTranscribed && <div class="split py-4 sm:py-5">
+          <p
+            class="text-muted-foreground flex max-w-xl flex-wrap gap-x-3 lg:col-start-2"
+          >
+            <span>逐字稿由 AI 轉錄，可能會有聽錯的情況。</span>
+            <a
+              href="/edit-guide"
+              class="hover:text-foreground underline underline-offset-4 transition-colors"
+            >
+              協助修正
+            </a>
+          </p>
+        </div>}
         <SpeechContent content={speech.content} recording={recording} />
       </section>
     </div>
@@ -369,21 +354,17 @@ const neighbours = [
       class="border-border grid gap-3 border-t pt-10 sm:grid-cols-2"
       aria-label="其他對話"
     >
-      {
-        neighbours.map(({ label, filename, name, date }) => (
-          <a
-            href={`/speeches/${filename}/`}
-            class="halo bg-muted flex flex-col gap-2 rounded-2xl p-6"
-          >
-            <span class="text-muted-foreground text-xs">
-              {label}，{date.slice(0, 4)}年{formatMonthDay(date)}
-            </span>
-            <span class="leading-snug font-semibold">
-              <TitleText text={name} />
-            </span>
-          </a>
-        ))
-      }
+      {neighbours.map(({ label, filename, name, date }) => <a
+        href={`/speeches/${filename}/`}
+        class="halo bg-muted flex flex-col gap-2 rounded-2xl p-6"
+      >
+        <span class="text-muted-foreground text-xs">
+          {label}，{date.slice(0, 4)}年{formatMonthDay(date)}
+        </span>
+        <span class="leading-snug font-semibold">
+          <TitleText text={name} />
+        </span>
+      </a>)}
     </nav>
   </div>
   <ChatBot client:only="react" />

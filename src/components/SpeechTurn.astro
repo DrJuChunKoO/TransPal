@@ -38,25 +38,17 @@ const cue =
           <LucideLink className="size-3.5" />
         </a>
       </div>
-      {
-        detail && (
-          <p class="text-muted-foreground mt-0.5 text-xs leading-snug">
-            {detail}
-          </p>
-        )
-      }
-      {
-        cue && (
-          <button
-            type="button"
-            data-seek={cue[0]}
-            aria-label={`從 ${formatTimestamp(cue[0])} 開始播放`}
-            class="halo text-muted-foreground hover:text-foreground -ml-2 block cursor-pointer rounded-lg px-2 py-1 text-xs tabular-nums transition-colors"
-          >
-            {formatTimestamp(cue[0])}
-          </button>
-        )
-      }
+      {detail && <p class="text-muted-foreground mt-0.5 text-xs leading-snug">
+        {detail}
+      </p>}
+      {cue && <button
+        type="button"
+        data-seek={cue[0]}
+        aria-label={`從 ${formatTimestamp(cue[0])} 開始播放`}
+        class="halo text-muted-foreground hover:text-foreground -ml-2 block cursor-pointer rounded-lg px-2 py-1 text-xs tabular-nums transition-colors"
+      >
+        {formatTimestamp(cue[0])}
+      </button>}
     </div>
   </header>
   <TimedText items={turn.items} recording={recording} />

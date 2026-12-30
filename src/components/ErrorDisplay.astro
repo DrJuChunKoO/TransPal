@@ -35,34 +35,28 @@ const buttonClass = "h-11 cursor-pointer rounded-full px-5";
     </a>
   </div>
 
-  {
-    suggestions.length > 0 && (
-      <section
-        class="split border-border mt-20 border-t pt-6"
-        aria-labelledby="suggestions-heading"
-      >
-        <h2 id="suggestions-heading" class="pt-4 text-base font-bold">
-          最近的對話
-        </h2>
-        <ul>
-          {suggestions.map(({ filename, name, date }) => (
-            <li>
-              <a
-                href={`/speeches/${filename}/`}
-                class="hover:bg-muted focus-visible:bg-muted -mx-4 block rounded-2xl px-4 py-4 transition-colors outline-none"
-              >
-                <span class="block leading-snug font-semibold">{name}</span>
-                <time
-                  datetime={date}
-                  class="text-muted-foreground mt-1 block text-xs"
-                >
-                  {formatDate(date)}
-                </time>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
+  {suggestions.length > 0 && <section
+    class="split border-border mt-20 border-t pt-6"
+    aria-labelledby="suggestions-heading"
+  >
+    <h2 id="suggestions-heading" class="pt-4 text-base font-bold">
+      最近的對話
+    </h2>
+    <ul>
+      {suggestions.map(({ filename, name, date }) => <li>
+        <a
+          href={`/speeches/${filename}/`}
+          class="hover:bg-muted focus-visible:bg-muted -mx-4 block rounded-2xl px-4 py-4 transition-colors outline-none"
+        >
+          <span class="block leading-snug font-semibold">{name}</span>
+          <time
+            datetime={date}
+            class="text-muted-foreground mt-1 block text-xs"
+          >
+            {formatDate(date)}
+          </time>
+        </a>
+      </li>)}
+    </ul>
+  </section>}
 </div>

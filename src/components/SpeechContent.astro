@@ -14,31 +14,25 @@ const { content, recording = null } = Astro.props;
 const blocks = groupTurns(content);
 ---
 
-{
-  blocks.map((block) => {
-    if (block.type === "turn") {
-      return <SpeechTurn turn={block} recording={recording} />;
-    }
-    if (block.type === "markdown") {
-      return (
-        <div class="split py-8">
-          <div class="border-border max-w-xl border-l-2 pl-6 lg:col-start-2">
-            <MarkdownContent content={block.text} />
-          </div>
-        </div>
-      );
-    }
-    return (
-      <div class="split py-8">
-        <p class="text-muted-foreground after:bg-border flex max-w-xl items-center gap-4 text-xs after:h-px after:flex-1 lg:col-start-2">
-          {block.text}
-        </p>
+{blocks.map((block) => {
+  if (block.type === "turn") {
+    return <SpeechTurn turn={block} recording={recording} />;
+  }
+  if (block.type === "markdown") {
+    return <div class="split py-8">
+      <div class="border-border max-w-xl border-l-2 pl-6 lg:col-start-2">
+        <MarkdownContent content={block.text} />
       </div>
-    );
-  })
-}
-{
-  !blocks.some(isTurn) && (
-    <p class="text-muted-foreground py-12">此對話暫無內容</p>
-  )
-}
+    </div>;
+  }
+  return <div class="split py-8">
+    <p
+      class="text-muted-foreground after:bg-border flex max-w-xl items-center gap-4 text-xs after:h-px after:flex-1 lg:col-start-2"
+    >
+      {block.text}
+    </p>
+  </div>;
+})}
+{!blocks.some(isTurn) && <p class="text-muted-foreground py-12">
+  此對話暫無內容
+</p>}

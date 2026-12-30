@@ -28,27 +28,19 @@ const links = [
     <div id="nav-dock" class="min-w-0 flex-1 sm:px-4"></div>
 
     <div class="-mr-3 flex shrink-0 items-center text-sm sm:gap-2">
-      {
-        links.map(({ href, label }) => (
-          <a
-            href={href}
-            class="halo text-muted-foreground hover:text-foreground mr-2 hidden rounded-lg p-1 whitespace-nowrap transition-colors sm:block"
-          >
-            {label}
-          </a>
-        ))
-      }
-      {
-        !isIndex && (
-          <a
-            href="/#search"
-            class="halo text-muted-foreground hover:text-foreground flex size-11 items-center justify-center rounded-full transition-colors"
-            aria-label="搜尋"
-          >
-            <LucideSearch className="size-5" />
-          </a>
-        )
-      }
+      {links.map(({ href, label }) => <a
+        href={href}
+        class="halo text-muted-foreground hover:text-foreground mr-2 hidden rounded-lg p-1 whitespace-nowrap transition-colors sm:block"
+      >
+        {label}
+      </a>)}
+      {!isIndex && <a
+        href="/#search"
+        class="halo text-muted-foreground hover:text-foreground flex size-11 items-center justify-center rounded-full transition-colors"
+        aria-label="搜尋"
+      >
+        <LucideSearch className="size-5" />
+      </a>}
       <DarkModeToggle client:load />
     </div>
   </nav>
