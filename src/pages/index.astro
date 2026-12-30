@@ -1,5 +1,7 @@
 ---
 import TitleText from "../components/TitleText.astro";
+import { buttonVariants } from "../components/ui/button";
+import LucideArrowRight from "~icons/lucide/arrow-right";
 import SpeechesList from "../components/SpeechesList.astro";
 import Layout from "../layouts/Layout.astro";
 import Search from "../components/Search";
@@ -104,17 +106,29 @@ const structuredData = {
           <article class="pt-14 pb-16 sm:pt-16 sm:pb-20">
             <a
               href={`/speeches/${latest.filename}/`}
-              class="group block max-w-4xl rounded-lg outline-none"
+              class="group flex flex-col items-start gap-x-8 gap-y-5 rounded-lg outline-none sm:flex-row sm:items-center sm:justify-between"
             >
-              <h2 class="text-xl leading-snug font-bold tracking-tight decoration-2 underline-offset-8 group-hover:underline group-focus-visible:underline sm:text-2xl">
-                <TitleText text={latest.speech.info.name} />
-              </h2>
-              <p class="text-muted-foreground mt-2 flex flex-wrap gap-x-4">
-                <time datetime={latest.speech.info.date}>
-                  {formatDate(latest.speech.info.date)}
-                </time>
-                <span>{guestLabel(latest.speech.content)}</span>
-              </p>
+              <div>
+                <h2 class="text-xl leading-snug font-bold tracking-tight sm:text-2xl">
+                  <TitleText text={latest.speech.info.name} />
+                </h2>
+                <p class="text-muted-foreground mt-2 flex flex-wrap gap-x-4">
+                  <time datetime={latest.speech.info.date}>
+                    {formatDate(latest.speech.info.date)}
+                  </time>
+                  <span>{guestLabel(latest.speech.content)}</span>
+                </p>
+              </div>
+              {/* Looks like a button, but the whole heading is the link. */}
+              <span
+                class:list={[
+                  buttonVariants(),
+                  "group-hover:bg-primary/80 group-focus-visible:ring-ring/50 h-10 rounded-full px-5 group-focus-visible:ring-3",
+                ]}
+              >
+                閱讀對話
+                <LucideArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+              </span>
             </a>
             <div class="mt-8 sm:mt-9">
               <FeaturedConversation
