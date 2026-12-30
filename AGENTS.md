@@ -1,160 +1,81 @@
-# Agent Guidelines for TransPal-astro
+# TransPal
 
-This document provides essential instructions for AI agents working in this repository. Adhere to these guidelines to ensure consistency and quality.
+A static site of transcripts of conversations and hearings with legislator 葛如鈞, at transpal.juchunko.com. Astro builds the pages, React runs the interactive parts, and a Cloudflare Worker (`src/worker/index.ts`) serves the build and the chat API. Site text is Taiwanese Traditional Chinese (台灣繁體中文).
 
-## 🛠 Build, Lint, and Test Commands
+This file lists what the code does not tell you. `README.md` and `src/test/README.md` are partly out of date, so trust `package.json` over them.
 
-- **Development:** `pnpm run dev` (Starts Astro dev server)
-- **Build:** `pnpm run build` (Generates search data and builds the project)
-- **Type Check:** `pnpm run check` (Runs `tsc` on TypeScript and Astro files; `@astrojs/ts-content-mapper` lets it read `.astro`)
-- **Run All Tests:** `pnpm run test` (Runs Vitest)
-- **Run Single Test:** `npx vitest <file-path>` (e.g., `npx vitest src/utils/speeches.test.ts`)
-- **Generate Data:** `pnpm run generate-data` (Updates `public/search-data.json` from JSON files in `public/speeches/`)
-- **Generate Playback Cues:** `pnpm run generate-cues` (Aligns transcripts with recordings, see §5.1; needs the local `recordings/` folder)
-- **Deploy:** `pnpm run deploy` (Deploys to Cloudflare Workers using Wrangler)
+## Commands
 
-## 🎨 Code Style & Conventions
+Use pnpm.
 
-### 1. General Principles
+| Task                    | Command                                                    |
+| ----------------------- | ---------------------------------------------------------- |
+| Type check              | `pnpm run check`                                           |
+| All tests, once         | `pnpm exec vitest run` (`pnpm run test` can stay in watch) |
+| One test file           | `pnpm exec vitest run src/utils/speeches.test.ts`          |
+| Format changed files    | `pnpm exec prettier --write <files>`                       |
+| Dev server              | `pnpm run dev`                                             |
+| Build                   | `pnpm run build`                                           |
+| Site with the Worker    | `pnpm run build`, then `pnpm run preview:worker`           |
+| Refresh the search data | `pnpm run generate-data`                                   |
+| Refresh playback cues   | `pnpm run generate-cues` (see Recordings)                  |
 
-- **Astro + React:** Use Astro components for static parts and React components (`.tsx`) for interactive elements.
-- **Client Directives:** Use `"use client";` at the top of React files intended for client-side use in Astro.
-- **Styling:** Use Tailwind CSS v4. Prefer utility classes over custom CSS. Use `@apply` sparingly.
-- **Icons:** Use `unplugin-icons` via the `~icons/lucide/` prefix (e.g., `import LucideBot from "~icons/lucide/bot"`).
+- Search reads `public/search-data.json`, which is generated and git-ignored. `build` creates it, `dev` does not.
+- The chat only works through the Worker, and needs `OPENROUTER_API_KEY` in `.dev.vars`. It reads transcripts from the `main` branch on GitHub, not from your working copy.
+- `pnpm run deploy` publishes to production. Run it only when asked.
 
-### 1.1 shadcn/ui (Base UI, `base-rhea`)
+## Before you finish
 
-The project uses shadcn/ui with the **Base UI** primitive library and the `rhea` preset (see `components.json`). Primitives live in `src/components/ui/`, the `cn()` helper in `src/lib/utils.ts`, and the theme in `src/styles/global.css`.
+- Run the type check and the tests. The Worker has `@ts-nocheck`, so the type check does not cover it.
+- For page, style or share image changes, run the build too. For visual changes, look at the page at phone and desktop width, in light and dark mode.
+- Format only the files you changed. Some existing files are not formatted, and reformatting them hides the real change.
+- Write commit messages as [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), such as `fix(speeches): correct speaker labels`.
 
-- **Add components with the CLI:** `pnpm dlx shadcn@latest add <component> -c .` The `-c .` is required — the root `pnpm-workspace.yaml` makes the CLI treat this repo as a monorepo root otherwise.
-- **Base UI, not Radix:** use `render={<button />}` for custom trigger elements, **not** `asChild`. Data attributes are Base UI's (`data-panel-open`, `data-starting-style`, `data-ending-style`).
-- **⚠️ Rewrite icon imports after every `add`:** registry components import from `lucide-react`, which this project does **not** install. Replace them with `~icons/lucide/*` (e.g. `ArrowDownIcon` → `import LucideArrowDown from "~icons/lucide/arrow-down"`). Never add `lucide-react` back.
-- **Use semantic colour tokens only:** `bg-background`, `bg-card`, `bg-muted`, `bg-accent`, `text-foreground`, `text-muted-foreground`, `border-border`, `ring-ring`, `text-destructive`, `bg-primary`/`text-primary-foreground`. These flip automatically under the `.dark` class — **never** write a `dark:` variant for a neutral colour.
-- **Exception — accents:** `rhea` is a monochrome palette, so `primary` is near-black. Blue (links, info, CTAs), yellow/amber (warnings) and green (success) are kept as raw Tailwind colours on purpose; do not remap them to `primary`. `Avatar.astro`'s per-speaker colour palette is data-driven — leave it alone.
-- **`prose-tight`:** the custom `@utility` in `global.css` that collapses typography margins. Use it for markdown rendered inside narrow surfaces (e.g. chat bubbles).
+## Transcripts
 
-### 1.2 Visual Design
+`public/speeches/<name>.json` is the source of the content. The file name is the page URL and may only contain `a-z A-Z 0-9 - _ .`.
 
-The site shares its look with juchunko.com: TikTok Sans with Noto Sans TC, warm stone neutrals, pill buttons, hairline borders, and few words.
+- **These are records of what real people said.** Fix clear transcription errors only. Do not paraphrase, polish or fill gaps. If the right words are uncertain, leave the text and report it.
+- **Names and terms:** check `docs/transcript-glossary.md` before correcting them. `docs/asr-context.md` has the prompts for transcribing new recordings.
+- **Reading:** many files are one very long line. Query them with `jq` or a script instead of printing them.
+- **Editing:** change the `content` items and keep the file's existing formatting, so that the diff stays small. Pages do not use `raw`.
+- **Item `id`:** keep it, and keep it unique within the file. Search results, shared links, the voice map and playback cues all point to it.
+- **AI notice:** every page already says that AI transcribed the text and may have misheard, so do not repeat it in `info.description`. Set `info.aiTranscribed` to `false` when the text has another source, such as the 立法院公報.
+- **Avatars:** `public/avatars/<speaker>.jpg` must match the `speaker` value exactly.
 
-- **Layout:** wrap a page in the `page` utility. Use `split` for rows that put "when" or "who" in the narrow left column and the content in the wide one. Use `halo` for the hover and focus outline of links and buttons.
-- **Type size:** the body is 14px (`text-sm`), set on `body`. Use `text-xs` for dates, times and other side information, `text-base` for section headings, and larger sizes only for page titles and the featured conversation. Markdown uses `prose-sm`. The search field stays 16px on phones, because iOS zooms in on smaller fields.
-- **Voice map:** the bars that show who speaks when. 葛如鈞 goes up, everyone else goes down, and every bar stands for the same amount of text. The logic is in `src/utils/conversation.ts`. Use `VoiceStrip.astro` for a static strip and `VoiceMap.tsx` for one the reader can click. On a conversation page (`SpeechMap.tsx`) it stands upright on the right from `lg` up, with 葛如鈞 on the left, and lies in the header on narrower screens. The share image (`OGImageTemplate.tsx`) reads the map from the built page, so keep the `voice`, `voice-legislator` and `voice-others` class names.
-- **Paragraphs:** `flowParagraphs()` joins short transcript items into paragraphs. Every item keeps its own `id`, because search results, the voice map and playback link to it.
-- **Titles:** render conversation titles with `TitleText.astro`, so that Chinese words do not break across lines.
-- **Inline text:** Astro keeps line breaks between tags as spaces, which show up between Chinese characters. Build such text as one string, as `TimedText.astro` does.
-- **Icons:** never put `opacity` on a stroke icon. Overlapping strokes get darker. Use an opaque colour token.
+## Recordings
 
-### 2. TypeScript & Types
+`src/data/recordings/<name>.json` holds the audio source and the time of every phrase. A page shows the player only when this file exists.
 
-- **Strict Typing:** Always use TypeScript. Avoid `any`. Use unknown and narrowing where appropriate.
-- **Imports:** Use `import type` for type-only imports to improve build performance.
-- **Validation:** Use **Zod** for runtime data validation, especially when loading speech JSON files or API responses.
-- **Shared Types:** Keep core data structures in `src/types/`. Avoid declaring types inside component files if they are reused.
-
-### 3. Component Architecture
-
-- **Functional Components:** Use functional components with hooks for React. Prefer `export default function ComponentName()`.
-- **Animations:** Use **Framer Motion** (`motion/react`) for transitions and interactive UI. Use `AnimatePresence` for exit animations.
-- **Naming:**
-  - Components: `PascalCase` (e.g., `SpeechContent.astro`, `ChatBot.tsx`).
-  - Utils/Hooks: `camelCase` (e.g., `getSpeech.ts`, `useChat`).
-  - Test files: `<filename>.test.ts` or `<filename>.test.tsx`.
-- **Props:** Define interfaces for component props. Document complex props with comments.
-
-### 4. Error Handling
-
-- Use the central error utility in `src/utils/errorHandler.ts`.
-- **Logging:** Log errors with `logError(error, context, severity)`.
-- **Context:** Include `component`, `action`, and relevant IDs (e.g., `filename`, `messageId`) in the context object.
-- **Severity Levels:** `low`, `medium`, `high`, `critical`.
-- **Retry Logic:** Use `retryWithBackoff` for unstable operations like network fetches or file loading.
-- **User Feedback:** Use `getUserFriendlyErrorMessage(error)` to provide localized error messages to users.
-
-### 5. Data & Scripts
-
-- **Speeches:** Located in `public/speeches/*.json`. These are source files for speech content.
-- **AI notice:** every speech page says that AI transcribed the text and may have misheard. Do not repeat this in `info.description`. Set `info.aiTranscribed` to `false` when the text has another source, such as the 立法院公報.
-- **Metadata Generation:** `scripts/generate-data.mjs` extracts metadata from speech files to create `public/search-data.json`.
-- **Dynamic Imports:** Use `import.meta.glob` for loading dynamic assets like speeches or avatars at build time.
-
-### 5.1 Recordings & Playback
-
-- **Cues:** `src/data/recordings/<speech>.json` holds the audio source and the start/end time of every phrase. A speech page shows the player only when this file exists.
-- **Do not edit cues by hand.** `scripts/generate-recording-cues.mjs` writes them from `recordings/manifest.json` and `recordings/merged/*.json`. The `recordings/` folder is git-ignored.
-- **After editing a transcript** run `pnpm run generate-cues` again. Until then an edited item is highlighted as a whole when its number of phrases changed.
-- **`start`/`end` in `public/speeches/*.json` are unreliable.** Some are wrong, so never use them for playback.
+- **Do not edit these files by hand.** `scripts/generate-recording-cues.mjs` writes them. It needs `ffprobe` and the local `recordings/` folder, which is not in git.
+- **After editing a transcript that has a recording,** run `pnpm run generate-cues`. If `recordings/` is missing, say that the cues were not updated. Until they are, an item whose number of phrases changed is highlighted as a whole.
+- **Do not use `start` and `end` from the transcripts for playback.** Some are wrong.
 - **YouTube:** the owner must allow embedding. Videos that do not are listed in `NOT_EMBEDDABLE` in the script.
 
-### 6. Formatting
+## Code
 
-- Code is formatted using **Prettier**.
-- Configuration: 2-space indentation, single quotes (unless JSX), no semi-colons (check `.prettierrc` if exists, otherwise default to project style).
-- Astro files use `prettier-plugin-astro`.
-- CSS uses `prettier-plugin-tailwindcss` for utility class sorting.
+- Use Astro components for static parts and React for interactive ones. A React component only runs in the browser when the Astro page gives it a `client:*` directive. `"use client"` has no effect here.
+- Log errors with `logError` from `src/utils/errorHandler.ts`.
+- Put types that several files use in `src/types/`.
+- Animate React components with `motion/react`.
+- Astro turns line breaks between tags into spaces, which show up between Chinese characters. Build such text as one string, as `TimedText.astro` does.
 
-## 📝 Conventional Commits 1.0.0
+### shadcn/ui
 
-Commit messages must follow the Conventional Commits specification. It provides an easy set of rules for creating an explicit commit history; which makes it easier to write automated tools on top of. This convention dovetails with SemVer, by describing the features, fixes, and breaking changes made in commit messages.
+Components in `src/components/ui/` use **Base UI**, not Radix, with the `base-rhea` style.
 
-### Structure
+- Add one with `pnpm dlx shadcn@latest add <component> -c .`. Without `-c .` the CLI takes the repo for a monorepo root.
+- Then replace its `lucide-react` imports, because that package is not installed: `import LucideArrowDown from "~icons/lucide/arrow-down"`. All icons use this form.
+- Use `render={<button />}` for a custom trigger, not `asChild`. State attributes are Base UI's, such as `data-panel-open` and `data-starting-style`.
 
-```text
-<type>[optional scope]: <description>
+## Design
 
-[optional body]
+The site shares its look with juchunko.com: TikTok Sans with Noto Sans TC, warm stone neutrals, pill buttons, hairline borders, and few words. The theme and custom utilities are in `src/styles/global.css`.
 
-[optional footer(s)]
-```
-
-### Technical Requirements
-
-- **Types**:
-  - **feat**: Adds a new feature (correlates with SemVer MINOR).
-  - **fix**: Patches a bug (correlates with SemVer PATCH).
-  - **docs**: Documentation changes.
-  - **style**: Changes that do not affect the meaning of the code.
-  - **refactor**: Code change that neither fixes a bug nor adds a feature.
-  - **perf**: Code change that improves performance.
-  - **test**: Adding missing tests or correcting existing tests.
-  - **chore**: Changes to the build process or auxiliary tools and libraries.
-- **Scope**: An optional noun describing a specific section of the codebase, enclosed in parentheses (e.g., `feat(parser):`).
-- **Description**: A short summary of the code changes, following the mandatory colon and space.
-- **Body**: Optional text providing additional context. It must begin one blank line after the description.
-- **Footer**: Optional metadata following the git trailer convention. It must begin one blank line after the body or description.
-
-### Breaking Changes
-
-Breaking changes correlate with SemVer MAJOR. They are indicated in two ways:
-
-1. **Exclamation Mark (!)**: Appended to the type or scope before the colon (e.g., `feat(api)!: change endpoint`).
-2. **Footer Entry**: A footer starting with the uppercase string `BREAKING CHANGE:` followed by a description of the change.
-
-| Element              | Rule                                                                                           |
-| -------------------- | ---------------------------------------------------------------------------------------------- |
-| **Case Sensitivity** | Types and scopes are not case-sensitive. `BREAKING CHANGE` must be uppercase in footers.       |
-| **Delimiters**       | A colon and a space must follow the type/scope prefix.                                         |
-| **Footer Tokens**    | Must use hyphens instead of whitespace (e.g., `See-also:`), except for `BREAKING CHANGE`.      |
-| **Blank Lines**      | One blank line is required between the description and body, and between the body and footers. |
-
-## 📂 Project Structure
-
-- `/src/components/`: Reusable UI components (Astro & React).
-- `/src/components/ui/`: shadcn/ui primitives (Base UI). Managed by the shadcn CLI — see §1.1 before editing.
-- `/src/lib/`: shadcn helpers (`cn()`).
-- `/src/data/recordings/`: Generated playback cues per speech.
-- `/src/layouts/`: Base layout components for pages.
-- `/src/pages/`: Astro routing pages.
-- `/src/utils/`: Business logic, data fetching, and error handling.
-- `/src/types/`: TypeScript definitions and Zod schemas.
-- `/src/worker/`: Cloudflare Worker logic for backend features.
-- `/public/speeches/`: Source JSON files for speech transcripts.
-- `/public/avatars/`: Speaker profile images (referenced by filename).
-- `/scripts/`: Build-time scripts for data processing.
-
-## 🧪 Testing Guidelines
-
-- Use **Vitest** for unit and component testing.
-- Use **Happy DOM** or **JSDOM** for React component tests.
-- Mock external dependencies and large data sets to keep tests fast.
-- Run tests before committing significant logic changes.
+- **Colour:** use semantic tokens for neutrals (`bg-background`, `text-muted-foreground`, `border-border`). They follow dark mode, so neutrals never need `dark:`. Blue for links and info, amber for warnings and green for success are raw Tailwind colours on purpose, because `primary` is near-black. Leave the speaker palette in `Avatar.astro` alone.
+- **Layout:** wrap a page in `page`. Use `split` for rows with "when" or "who" in the narrow left column and the content in the wide one. Use `halo` for the hover and focus outline of links and buttons, and `prose-tight` for markdown in narrow places such as chat bubbles.
+- **Type size:** the body is `text-sm`. Use `text-xs` for dates and side information, `text-base` for section headings, and larger sizes only for page titles and the featured conversation. Markdown uses `prose-sm`. Keep the search field at 16px on phones, because iOS zooms in on smaller fields.
+- **Icons:** never put opacity on a stroke icon, because overlapping strokes get darker. Use an opaque colour token.
+- **Titles:** render conversation titles with `TitleText.astro`, so that Chinese words do not break across lines.
+- **Paragraphs:** `flowParagraphs()` joins short transcript items into paragraphs. Every item must keep its own `id` in the page.
+- **Voice map:** the bars that show who speaks when. 葛如鈞 goes up, everyone else goes down, and every bar stands for the same amount of text. On a conversation page it stands upright on the right from `lg` up, with 葛如鈞 on the left, and lies in the header on narrower screens. The logic is in `src/utils/conversation.ts`. Use `VoiceStrip.astro` for a static strip and `VoiceMap.tsx` for a clickable one. Share images read the map from the built page, so keep the class names `voice`, `voice-legislator` and `voice-others`.
