@@ -1,13 +1,12 @@
 import React from "react";
-import type { RenderFunctionInput } from "astro-opengraph-images";
-import { VOICE_HEIGHT } from "../utils/conversation";
+import type { RenderFunctionInput } from "astro-takumi";
 import { splitTitleWords } from "../utils/titleWords";
 
 const PAGE_PADDING = 72;
 const WIDTH = 1200 - PAGE_PADDING * 2;
 const MAP_HEIGHT = 150;
 
-// Satori does not know the CSS variables of the site.
+// The renderer does not load the stylesheet of the site.
 const INK = "#0c0a09";
 const MUTED = "#79716b";
 const OTHERS = "#bbb7b4";
@@ -15,29 +14,30 @@ const OTHERS = "#bbb7b4";
 /** The voice map of the page, stretched to the width of the image. */
 function VoiceMapImage({ document }: { document: Document }) {
   const svg = document.querySelector(".voice svg");
-  const columns = Number(svg?.getAttribute("viewBox")?.split(" ")[2]);
-  if (!svg || !columns) return null;
+  const viewBox = svg?.getAttribute("viewBox");
+  const columns = Number(viewBox?.split(" ")[2]);
+  if (!svg || !viewBox || !columns) return null;
 
-  const scaleX = WIDTH / columns;
-  const scaleY = MAP_HEIGHT / VOICE_HEIGHT;
-  // Satori cannot keep a stroke even while stretching, so scale the numbers.
-  const scaled = (selector: string) =>
-    (svg.querySelector(selector)?.getAttribute("d") ?? "").replace(
-      /M([\d.]+) ([\d.]+)v(-?[\d.]+)/g,
-      (_, x, y, length) => `M${x * scaleX} ${y * scaleY}v${length * scaleY}`,
-    );
+  const bars = (selector: string, stroke: string) => (
+    <path
+      d={svg.querySelector(selector)?.getAttribute("d") ?? ""}
+      stroke={stroke}
+      vectorEffect="non-scaling-stroke"
+    />
+  );
 
   return (
     <svg
       width={WIDTH}
       height={MAP_HEIGHT}
-      viewBox={`0 0 ${WIDTH} ${MAP_HEIGHT}`}
+      viewBox={viewBox}
+      preserveAspectRatio="none"
       fill="none"
       strokeLinecap="round"
-      strokeWidth={scaleX * 0.56}
+      strokeWidth={(WIDTH / columns) * 0.56}
     >
-      <path d={scaled(".voice-others")} stroke={OTHERS} />
-      <path d={scaled(".voice-legislator")} stroke={INK} />
+      {bars(".voice-others", OTHERS)}
+      {bars(".voice-legislator", INK)}
     </svg>
   );
 }
@@ -85,19 +85,16 @@ export default async function OGImageTemplate({
       </div>
       <div
         style={{
-          display: "flex",
-          flexWrap: "wrap",
           fontSize: titleSize(heading),
           fontWeight: 700,
           lineHeight: 1.3,
           letterSpacing: "-0.02em",
+          // Zero-width spaces let the title wrap between words only.
+          wordBreak: "keep-all",
+          textWrap: "pretty",
         }}
       >
-        {splitTitleWords(heading).map((word, i) => (
-          <span key={i} style={{ whiteSpace: "pre" }}>
-            {word}
-          </span>
-        ))}
+        {splitTitleWords(heading).join("\u200b")}
       </div>
       <VoiceMapImage document={document} />
     </div>

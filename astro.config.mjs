@@ -3,7 +3,7 @@ import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
 import partytown from "@astrojs/partytown";
 import tailwindcss from "@tailwindcss/vite";
-import opengraphImages from "astro-opengraph-images";
+import astroTakumi from "astro-takumi";
 import OGImageTemplate from "./src/components/OGImageTemplate.tsx";
 import * as fs from "fs";
 import Icons from "unplugin-icons/vite";
@@ -16,7 +16,7 @@ export default defineConfig({
       // Only include React runtime for interactive components
       include: ["**/components/**/*"],
     }),
-    opengraphImages({
+    astroTakumi({
       options: {
         width: 1200,
         height: 630,
@@ -58,17 +58,6 @@ export default defineConfig({
         jsx: "react",
       }),
     ],
-    build: {
-      rollupOptions: {
-        external: ["@resvg/resvg-js"],
-      },
-    },
-    optimizeDeps: {
-      exclude: ["@resvg/resvg-js"],
-    },
-    ssr: {
-      external: ["@resvg/resvg-js"],
-    },
   },
   // Enable prefetch for better navigation performance
   prefetch: {
