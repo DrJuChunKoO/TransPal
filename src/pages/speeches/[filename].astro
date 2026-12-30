@@ -346,6 +346,21 @@ const neighbours = [
         aria-labelledby="speech-content-heading"
       >
         <h2 id="speech-content-heading" class="sr-only">對話內容</h2>
+        {
+          speech.info.aiTranscribed && (
+            <div class="split py-4 sm:py-5">
+              <p class="text-muted-foreground flex max-w-xl flex-wrap gap-x-3 lg:col-start-2">
+                <span>逐字稿由 AI 轉錄，可能會有聽錯的情況。</span>
+                <a
+                  href="/edit-guide"
+                  class="hover:text-foreground underline underline-offset-4 transition-colors"
+                >
+                  協助修正
+                </a>
+              </p>
+            </div>
+          )
+        }
         <SpeechContent content={speech.content} recording={recording} />
       </section>
     </div>

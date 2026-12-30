@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach, vi } from "vitest";
 import {
   getAllSpeeches,
+  getSpeech,
   getSpeechByFilename,
   searchSpeeches,
   getMessageById,
@@ -34,6 +35,17 @@ vi.mock("./generated/index.js", () => ({
 }));
 
 describe("speeches utilities", () => {
+  describe("getSpeech", () => {
+    it("marks a transcript as made by AI unless the file says no", async () => {
+      const recorded = await getSpeech("2024-04-18-fida-1st-visit");
+      const gazette = await getSpeech(
+        "2026-06-03-legislative-review-virtual-asset-service-act",
+      );
+      expect(recorded?.info.aiTranscribed).toBe(true);
+      expect(gazette?.info.aiTranscribed).toBe(false);
+    });
+  });
+
   describe("getAllSpeeches", () => {
     it("should return all speeches", () => {
       const speeches = getAllSpeeches();

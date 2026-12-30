@@ -149,6 +149,7 @@ export async function getSpeech(
           date: speechData.info?.date || "",
           time: speechData.info?.time || "",
           description: speechData.info?.description || "",
+          aiTranscribed: speechData.info?.aiTranscribed !== false,
           filename: filename,
           slug: filename,
         },

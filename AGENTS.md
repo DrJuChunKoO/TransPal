@@ -74,6 +74,7 @@ The site shares its look with juchunko.com: TikTok Sans with Noto Sans TC, warm 
 ### 5. Data & Scripts
 
 - **Speeches:** Located in `public/speeches/*.json`. These are source files for speech content.
+- **AI notice:** every speech page says that AI transcribed the text and may have misheard. Do not repeat this in `info.description`. Set `info.aiTranscribed` to `false` when the text has another source, such as the 立法院公報.
 - **Metadata Generation:** `scripts/generate-data.mjs` extracts metadata from speech files to create `public/search-data.json`.
 - **Dynamic Imports:** Use `import.meta.glob` for loading dynamic assets like speeches or avatars at build time.
 

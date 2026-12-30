@@ -14,6 +14,8 @@ export interface SpeechInfo {
   date: string;
   time?: string;
   description?: string;
+  /** Whether the page warns that AI may have misheard. True unless the file says no. */
+  aiTranscribed: boolean;
   filename: string;
   slug: string;
 }
