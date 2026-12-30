@@ -170,6 +170,19 @@ export function voicePath(
     .join("");
 }
 
+/** Averages every `size` columns into one, for narrow screens. */
+export function mergeColumns(
+  columns: Pick<VoiceColumn, "legislator" | "others">[],
+  size: number,
+): Pick<VoiceColumn, "legislator" | "others">[] {
+  return Array.from({ length: Math.ceil(columns.length / size) }, (_, i) => {
+    const group = columns.slice(i * size, (i + 1) * size);
+    const average = (side: "legislator" | "others") =>
+      group.reduce((sum, column) => sum + column[side], 0) / group.length;
+    return { legislator: average("legislator"), others: average("others") };
+  });
+}
+
 export interface SpeakerShare {
   name: string;
   /** Share of all spoken characters, from 0 to 1. */

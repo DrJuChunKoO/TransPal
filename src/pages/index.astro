@@ -7,6 +7,7 @@ import FeaturedConversation from "../components/FeaturedConversation";
 import { getSpeech, getSpeeches } from "../utils/speeches";
 import { getRecording } from "../utils/recordings";
 import { guestLabel, isLegislator, mapColumns } from "../utils/conversation";
+import { splitTitleWords } from "../utils/titleWords";
 import { formatDate } from "../utils/format";
 
 const conversations = (
@@ -91,7 +92,9 @@ const structuredData = {
       <p
         class="text-muted-foreground mt-4 text-lg leading-relaxed text-pretty sm:text-xl"
       >
-        拜會、專訪與質詢的完整對話，可以搜尋，也可以邊聽邊讀。
+        <TitleText
+          text="拜會、專訪與質詢的完整對話，可以搜尋，也可以邊聽邊讀。"
+        />
       </p>
     </header>
 
@@ -121,6 +124,7 @@ const structuredData = {
                 href={`/speeches/${latest.filename}/`}
                 columns={latestColumns}
                 initial={quotedColumn}
+                initialWords={splitTitleWords(latestColumns[quotedColumn].text)}
               />
             </div>
           </article>

@@ -10,6 +10,6 @@ const { content, cacheKey } = Astro.props;
 ---
 
 <div
-  class="prose prose-stone dark:prose-invert max-w-none"
+  class="prose prose-stone dark:prose-invert max-sm:prose-ol:pl-5 max-sm:prose-ul:pl-5 max-w-none"
   set:html={processMarkdown(content, cacheKey)}
 />

@@ -4,6 +4,7 @@ import {
   flowParagraphs,
   groupTurns,
   guestLabel,
+  mergeColumns,
   needsSpace,
   shortNames,
   speakerShares,
@@ -128,6 +129,24 @@ describe("voicePath", () => {
     ];
     expect(voicePath(columns, "legislator")).toBe("M0.5 45v-40");
     expect(voicePath(columns, "others")).toBe("M1.5 55v40");
+  });
+});
+
+describe("mergeColumns", () => {
+  it("averages neighbours and keeps a shorter last group", () => {
+    expect(
+      mergeColumns(
+        [
+          { legislator: 1, others: 0 },
+          { legislator: 0, others: 1 },
+          { legislator: 0, others: 1 },
+        ],
+        2,
+      ),
+    ).toEqual([
+      { legislator: 0.5, others: 0.5 },
+      { legislator: 0, others: 1 },
+    ]);
   });
 });
 

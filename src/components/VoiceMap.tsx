@@ -1,6 +1,12 @@
 import { useRef } from "react";
 import { cn } from "@/lib/utils";
-import { VOICE_HEIGHT, voicePath, type MapColumn } from "@/utils/conversation";
+import {
+  mergeColumns,
+  VOICE_HEIGHT,
+  voicePath,
+  type MapColumn,
+  type VoiceColumn,
+} from "@/utils/conversation";
 
 interface VoiceMapProps {
   columns: MapColumn[];
@@ -10,6 +16,8 @@ interface VoiceMapProps {
   onPick: (index: number) => void;
   /** Column the reader has reached. */
   position?: number | null;
+  /** How many columns share one bar on phones. */
+  narrowStep?: number;
   className?: string;
 }
 
@@ -24,12 +32,12 @@ export default function VoiceMap({
   onActive,
   onPick,
   position = null,
+  narrowStep = 2,
   className,
 }: VoiceMapProps) {
   const pointerDown = useRef(false);
   const last = columns.length - 1;
   const value = active ?? position ?? 0;
-  const highlighted = active === null ? null : columns[active];
 
   const indexAt = (event: React.PointerEvent<HTMLElement>) => {
     const { left, width } = event.currentTarget.getBoundingClientRect();
@@ -43,30 +51,13 @@ export default function VoiceMap({
         "voice has-focus-visible:ring-ring has-focus-visible:ring-offset-background relative rounded-md has-focus-visible:ring-2 has-focus-visible:ring-offset-4",
         className,
       )}
-      style={{ "--columns": columns.length } as React.CSSProperties}
     >
-      <svg
-        viewBox={`0 0 ${columns.length} ${VOICE_HEIGHT}`}
-        preserveAspectRatio="none"
-        aria-hidden="true"
-      >
-        <path className="voice-others" d={voicePath(columns, "others")} />
-        <path
-          className="voice-legislator"
-          d={voicePath(columns, "legislator")}
-        />
-        {highlighted && (
-          <g transform={`translate(${active} 0)`}>
-            <path
-              className="voice-active"
-              d={
-                voicePath([highlighted], "legislator") +
-                voicePath([highlighted], "others")
-              }
-            />
-          </g>
-        )}
-      </svg>
+      <Bars columns={columns} active={active} className="max-sm:hidden" />
+      <Bars
+        columns={mergeColumns(columns, narrowStep)}
+        active={active === null ? null : Math.floor(active / narrowStep)}
+        className="sm:hidden"
+      />
       {position !== null && (
         <span
           aria-hidden="true"
@@ -111,5 +102,37 @@ export default function VoiceMap({
         }}
       />
     </div>
+  );
+}
+
+interface BarsProps {
+  columns: Pick<VoiceColumn, "legislator" | "others">[];
+  active: number | null;
+  className: string;
+}
+
+function Bars({ columns, active, className }: BarsProps) {
+  return (
+    <svg
+      viewBox={`0 0 ${columns.length} ${VOICE_HEIGHT}`}
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      className={className}
+      style={{ "--columns": columns.length } as React.CSSProperties}
+    >
+      <path className="voice-others" d={voicePath(columns, "others")} />
+      <path className="voice-legislator" d={voicePath(columns, "legislator")} />
+      {active !== null && (
+        <g transform={`translate(${active} 0)`}>
+          <path
+            className="voice-active"
+            d={
+              voicePath([columns[active]], "legislator") +
+              voicePath([columns[active]], "others")
+            }
+          />
+        </g>
+      )}
+    </svg>
   );
 }

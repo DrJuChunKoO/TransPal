@@ -120,6 +120,7 @@ export default function SpeechMap({ columns }: SpeechMapProps) {
                     position={position}
                     onActive={setActive}
                     onPick={goTo}
+                    narrowStep={4}
                     className="h-8"
                   />
                   {preview && (
