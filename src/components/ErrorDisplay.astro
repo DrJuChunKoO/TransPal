@@ -16,12 +16,12 @@ const buttonClass = "h-11 cursor-pointer rounded-full px-5";
 
 <div class="page pt-14 sm:pt-24">
   <h1
-    class="max-w-3xl text-4xl leading-tight font-bold tracking-tight sm:text-6xl"
+    class="max-w-3xl text-2xl leading-tight font-bold tracking-tight sm:text-4xl"
   >
     {title}
   </h1>
   <p
-    class="text-muted-foreground mt-4 max-w-2xl text-lg leading-relaxed wrap-anywhere sm:text-xl"
+    class="text-muted-foreground mt-4 max-w-xl leading-relaxed wrap-anywhere sm:text-base"
   >
     {message}
   </p>
@@ -41,7 +41,7 @@ const buttonClass = "h-11 cursor-pointer rounded-full px-5";
         class="split border-border mt-20 border-t pt-6"
         aria-labelledby="suggestions-heading"
       >
-        <h2 id="suggestions-heading" class="pt-3 text-xl font-bold">
+        <h2 id="suggestions-heading" class="pt-4 text-base font-bold">
           最近的對話
         </h2>
         <ul>
@@ -51,12 +51,10 @@ const buttonClass = "h-11 cursor-pointer rounded-full px-5";
                 href={`/speeches/${filename}/`}
                 class="hover:bg-muted focus-visible:bg-muted -mx-4 block rounded-2xl px-4 py-4 transition-colors outline-none"
               >
-                <span class="block text-lg leading-snug font-semibold">
-                  {name}
-                </span>
+                <span class="block leading-snug font-semibold">{name}</span>
                 <time
                   datetime={date}
-                  class="text-muted-foreground mt-1 block text-sm"
+                  class="text-muted-foreground mt-1 block text-xs"
                 >
                   {formatDate(date)}
                 </time>

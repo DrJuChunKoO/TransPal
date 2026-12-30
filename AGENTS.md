@@ -38,6 +38,7 @@ The project uses shadcn/ui with the **Base UI** primitive library and the `rhea`
 The site shares its look with juchunko.com: TikTok Sans with Noto Sans TC, warm stone neutrals, pill buttons, hairline borders, and few words.
 
 - **Layout:** wrap a page in the `page` utility. Use `split` for rows that put "when" or "who" in the narrow left column and the content in the wide one. Use `halo` for the hover and focus outline of links and buttons.
+- **Type size:** the body is 14px (`text-sm`), set on `body`. Use `text-xs` for dates, times and other side information, `text-base` for section headings, and larger sizes only for page titles and the featured conversation. Markdown uses `prose-sm`. The search field stays 16px on phones, because iOS zooms in on smaller fields.
 - **Voice map:** the bars that show who speaks when. 葛如鈞 goes up, everyone else goes down, and every bar stands for the same amount of text. The logic is in `src/utils/conversation.ts`. Use `VoiceStrip.astro` for a static strip and `VoiceMap.tsx` for one the reader can click. The share image (`OGImageTemplate.tsx`) reads the map from the built page, so keep the `voice`, `voice-legislator` and `voice-others` class names.
 - **Paragraphs:** `flowParagraphs()` joins short transcript items into paragraphs. Every item keeps its own `id`, because search results, the voice map and playback link to it.
 - **Titles:** render conversation titles with `TitleText.astro`, so that Chinese words do not break across lines.

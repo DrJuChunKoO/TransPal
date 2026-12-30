@@ -134,7 +134,7 @@ export default function Search() {
           }}
           placeholder="搜尋對話內容"
           aria-label="搜尋對話內容"
-          className="placeholder:text-muted-foreground h-full min-w-0 flex-1 bg-transparent text-base outline-none sm:text-lg [&::-webkit-search-cancel-button]:hidden"
+          className="placeholder:text-muted-foreground h-full min-w-0 flex-1 bg-transparent text-base outline-none sm:text-sm [&::-webkit-search-cancel-button]:hidden"
         />
         {input ? (
           <Button
@@ -150,7 +150,7 @@ export default function Search() {
             <LucideX />
           </Button>
         ) : (
-          <kbd className="border-border text-muted-foreground mr-3 hidden h-7 min-w-7 items-center justify-center rounded-lg border px-2 font-sans text-sm sm:flex">
+          <kbd className="border-border text-muted-foreground mr-3 hidden h-7 min-w-7 items-center justify-center rounded-lg border px-2 font-sans text-xs sm:flex">
             /
           </kbd>
         )}
@@ -201,7 +201,7 @@ function Results({ query, hits }: { query: string; hits: SearchHit[] }) {
             key={hit.filename}
             className="split border-border gap-y-1 border-t py-8"
           >
-            <p className="text-muted-foreground text-sm lg:pt-1">
+            <p className="text-muted-foreground text-xs lg:pt-1">
               <time dateTime={hit.date}>{formatDate(hit.date)}</time>
               {hit.count > 0 && (
                 <span className="ml-3 lg:mt-1 lg:ml-0 lg:block">
@@ -210,7 +210,7 @@ function Results({ query, hits }: { query: string; hits: SearchHit[] }) {
               )}
             </p>
             <div>
-              <h2 className="text-xl leading-snug font-semibold">
+              <h2 className="text-base leading-snug font-semibold">
                 <a
                   href={`/speeches/${hit.filename}/`}
                   className="decoration-2 underline-offset-4 outline-none hover:underline focus-visible:underline"
@@ -225,7 +225,7 @@ function Results({ query, hits }: { query: string; hits: SearchHit[] }) {
                       href={`/speeches/${hit.filename}/#${id}`}
                       className="hover:bg-muted focus-visible:bg-muted -mx-4 block rounded-xl px-4 py-3 leading-relaxed transition-colors outline-none"
                     >
-                      <span className="text-muted-foreground block text-sm">
+                      <span className="text-muted-foreground block text-xs">
                         {speaker}
                       </span>
                       {parts.map(({ text, match }, i) =>

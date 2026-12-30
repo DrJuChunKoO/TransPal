@@ -35,10 +35,10 @@ export default function FeaturedConversation({
         className="halo block rounded-lg"
         aria-label={`前往這段發言：${quoted.text}`}
       >
-        <span className="text-muted-foreground text-sm font-medium">
+        <span className="text-muted-foreground text-xs font-medium">
           {quoted.speaker}
         </span>
-        <span className="mt-2 line-clamp-3 h-[4.2em] text-xl leading-[1.4] font-medium text-balance wrap-anywhere break-keep sm:line-clamp-2 sm:h-[2.8em] sm:text-2xl sm:leading-[1.4]">
+        <span className="mt-2 line-clamp-3 h-[4.2em] text-base leading-[1.4] font-medium text-balance wrap-anywhere break-keep sm:line-clamp-2 sm:h-[2.8em] sm:text-lg sm:leading-[1.4]">
           {words.map((word, i) => (
             <Fragment key={i}>
               {word}

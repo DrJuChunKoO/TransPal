@@ -250,12 +250,12 @@ const neighbours = [
         所有對話
       </a>
       <h1
-        class="mt-4 max-w-4xl text-3xl leading-[1.3] font-bold tracking-tight wrap-anywhere sm:mt-6 sm:text-5xl sm:leading-[1.25]"
+        class="mt-4 max-w-4xl text-2xl leading-[1.3] font-bold tracking-tight wrap-anywhere sm:mt-6 sm:text-3xl sm:leading-[1.3]"
       >
         <TitleText text={speech.info.name} />
       </h1>
       <div
-        class="text-muted-foreground mt-3 flex flex-wrap items-center gap-x-3 sm:text-lg"
+        class="text-muted-foreground mt-3 flex flex-wrap items-center gap-x-3"
       >
         <time datetime={speech.info.date}>{formatDate(speech.info.date)}</time>
         {
@@ -327,10 +327,10 @@ const neighbours = [
           class="split border-border gap-y-4 border-t py-10 sm:py-12"
           aria-labelledby="summary-heading"
         >
-          <h2 id="summary-heading" class="text-xl font-bold">
+          <h2 id="summary-heading" class="text-base font-bold">
             摘要
           </h2>
-          <div class="max-w-2xl wrap-anywhere">
+          <div class="max-w-xl wrap-anywhere">
             <MarkdownContent
               content={speech.info.description}
               cacheKey={`speech-desc-${filename}`}
@@ -358,10 +358,10 @@ const neighbours = [
             href={`/speeches/${filename}/`}
             class="halo bg-muted flex flex-col gap-2 rounded-2xl p-6"
           >
-            <span class="text-muted-foreground text-sm">
+            <span class="text-muted-foreground text-xs">
               {label}，{date.slice(0, 4)}年{formatMonthDay(date)}
             </span>
-            <span class="text-lg leading-snug font-semibold">
+            <span class="leading-snug font-semibold">
               <TitleText text={name} />
             </span>
           </a>

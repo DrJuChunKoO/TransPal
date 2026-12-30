@@ -25,11 +25,11 @@ const guests = guestLabel(speech.content);
   data-conversation
 >
   <div>
-    <h3 class="text-lg leading-snug font-semibold text-pretty">
+    <h3 class="leading-snug font-semibold text-pretty">
       <TitleText text={name} />
     </h3>
     <p
-      class="text-muted-foreground mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm"
+      class="text-muted-foreground mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs"
     >
       <time datetime={date} class="tabular-nums">{formatMonthDay(date)}</time>
       {guests && <span>{guests}</span>}

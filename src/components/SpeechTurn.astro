@@ -19,7 +19,7 @@ const cue =
   spanCues(turn.items.flatMap(({ id }) => recording.cues[id] ?? []));
 ---
 
-<article class="split group gap-y-3 py-6 sm:py-7">
+<article class="split group gap-y-2 py-4 sm:py-5">
   <header
     class:list={[
       "flex gap-3 lg:sticky lg:top-[calc(var(--nav-height)+1.5rem)] lg:self-start",
@@ -40,7 +40,7 @@ const cue =
       </div>
       {
         detail && (
-          <p class="text-muted-foreground mt-0.5 text-sm leading-snug">
+          <p class="text-muted-foreground mt-0.5 text-xs leading-snug">
             {detail}
           </p>
         )
@@ -51,7 +51,7 @@ const cue =
             type="button"
             data-seek={cue[0]}
             aria-label={`從 ${formatTimestamp(cue[0])} 開始播放`}
-            class="halo text-muted-foreground hover:text-foreground -ml-2 block cursor-pointer rounded-lg px-2 py-1 text-sm tabular-nums transition-colors"
+            class="halo text-muted-foreground hover:text-foreground -ml-2 block cursor-pointer rounded-lg px-2 py-1 text-xs tabular-nums transition-colors"
           >
             {formatTimestamp(cue[0])}
           </button>
