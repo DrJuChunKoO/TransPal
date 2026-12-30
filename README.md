@@ -1,234 +1,116 @@
-# TransPal Astro
+# TransPal
 
-高效能會議記錄搜尋與管理系統，使用 Astro 框架建構，專為靜態部署優化。
+立法委員葛如鈞（寶博士）的對話逐字稿網站：[transpal.juchunko.com](https://transpal.juchunko.com)
 
-## 🎯 專案特色
+## 功能
 
-- **極速搜尋體驗** - 即時搜尋數百場會議記錄，響應時間 < 100ms
-- **響應式設計** - 完美適配桌面、平板、手機等各種裝置
-- **深色模式支援** - 自動切換深色/淺色主題
-- **SEO 優化** - 靜態生成，極速載入，搜尋引擎友善
-- **無障礙設計** - 符合 WCAG 2.1 標準
+- 搜尋所有逐字稿，並直接跳到符合的段落
+- 用波形顯示誰在什麼時候發言，點一下就能跳到那一段
+- 有錄音的場次可以邊聽邊看，播放時會標示目前的句子
+- 用 AI 助手詢問目前這份逐字稿的內容
+- 支援深色模式與 RSS
 
-## 🚀 快速開始
+## 修正逐字稿
 
-### 系統需求
+發現錯字或講者標錯時，請照[逐字稿修改教學](https://transpal.juchunko.com/edit-guide)操作。只需要瀏覽器和 GitHub 帳號。
 
-- **Node.js**: 20.x 或更高版本
-- **pnpm**: 最新版本（推薦使用 pnpm）
-- **Git**: 最新版本
+## 本機開發
 
-### 安裝與執行
+需要 Node.js 22 以上和 pnpm。
 
 ```bash
-# 複製專案
-git clone [repository-url]
-cd Transpal-astro
-
-# 安裝依賴
+git clone https://github.com/DrJuChunKoO/TransPal.git
+cd TransPal
 pnpm install
-
-# 開發模式
-pnpm dev
-
-# 建構專案（包含資料生成）
-pnpm build
-
-# 生產建構（使用生產配置）
-pnpm build:production
-
-# 預覽建構結果
-pnpm preview
-
-# 檢查程式碼
-pnpm check
+pnpm run generate-data
+pnpm run dev
 ```
 
-## 📁 專案結構
+`generate-data` 會產生搜尋用的 `public/search-data.json`。這個檔案不在 git 裡，新增或修改逐字稿後要重新產生。
 
-```
-TransPal-astro/
-├── public/
-│   ├── speeches/          # 會議記錄 JSON 檔案
-│   ├── avatars/          # 發言者頭像圖片
-├── src/
-│   ├── components/       # Astro 和 React 元件
-│   │   ├── Search.tsx    # 搜尋功能元件
-│   │   ├── Avatar.astro  # 頭像顯示元件
-│   │   └── DarkModeToggle.tsx
-│   ├── layouts/          # 頁面佈局
-│   ├── pages/            # 路由頁面
-│   ├── styles/           # 全域樣式
-│   ├── utils/            # 工具函數
-│   └── types/            # TypeScript 型別定義
-├── scripts/
-│   └── generate-data.mjs # 搜尋資料生成腳本
-├── astro.config.mjs      # Astro 配置
-├── wrangler.toml         # Cloudflare Pages 配置
-└── _headers              # HTTP 安全標頭
+| 指令                      | 用途                                                |
+| ------------------------- | --------------------------------------------------- |
+| `pnpm run dev`            | 啟動開發伺服器                                      |
+| `pnpm run check`          | 檢查型別                                            |
+| `pnpm run test`           | 執行測試                                            |
+| `pnpm run build`          | 產生搜尋資料，並把網站建構到 `dist/`                |
+| `pnpm run preview`        | 預覽建構結果，不含 AI 助手                          |
+| `pnpm run preview:worker` | 用 Cloudflare Worker 預覽建構結果，含 AI 助手       |
+| `pnpm run generate-cues`  | 重新產生播放時間軸，需要 `ffprobe` 和本機的錄音資料 |
+| `pnpm run deploy`         | 把 `dist/` 部署到正式站                             |
+
+### AI 助手
+
+AI 助手透過 OpenRouter 運作。要在本機使用，請在專案根目錄建立 `.dev.vars`：
+
+```text
+OPENROUTER_API_KEY=你的金鑰
 ```
 
-## 🛠️ 核心技術
+接著執行 `pnpm run build` 和 `pnpm run preview:worker`。助手讀取的是 GitHub 上 `main` 分支的逐字稿，所以看不到本機尚未推送的修改。
 
-- **Astro** - 靜態網站生成框架
-- **TypeScript** - 型別安全的 JavaScript
-- **Tailwind CSS** - 實用優先的 CSS 框架
-- **React** - 互動式 UI 元件
-- **Vitest** - 單元測試框架
-- **Cloudflare Pages** - 全球 CDN 部署
+## 新增逐字稿
 
-## 🚀 部署指南
+在 `public/speeches/` 新增 JSON 檔，檔名格式為 `YYYY-MM-DD-description.json`。檔名就是網址，只能使用英文字母、數字、`-`、`_` 和 `.`。
 
-### 自動部署 (推薦)
+```json
+{
+  "version": "1.0",
+  "info": {
+    "name": "會議名稱",
+    "date": "2025-01-16",
+    "description": "會議描述"
+  },
+  "content": [
+    {
+      "id": "a1b2c3",
+      "speaker": "葛如鈞委員",
+      "text": "發言內容",
+      "type": "speech"
+    }
+  ]
+}
+```
 
-1. **連接 Git 儲存庫**
-   - 登入 [Cloudflare Dashboard](https://dash.cloudflare.com)
-   - 前往 Pages > Create a project
-   - 連接您的 GitHub/GitLab 儲存庫
+- `id` 在同一份檔案裡不能重複，發布後也不要更改，因為分享連結和播放時間軸都會用到。
+- `type` 可以是 `speech`（發言）、`divider`（分隔標題）、`event`（事件）或 `markdown`。
+- 頁面預設會提醒讀者內容由 AI 轉錄。如果文字來自立法院公報等其他來源，請在 `info` 加上 `"aiTranscribed": false`。
+- 講者頭像放在 `public/avatars/`，檔名要和 `speaker` 完全相同，例如 `葛如鈞委員.jpg`。
 
-2. **建構設定**
+人名和專有名詞的正確寫法請查[詞彙表](docs/transcript-glossary.md)，轉錄錄音時可以使用[語音辨識提示詞](docs/asr-context.md)。
 
-   ```
-   Build command: pnpm build:production
-   Build output directory: dist
-   Root directory: (留空)
-   ```
+## 部署
 
-3. **環境變數**
-   ```
-   NODE_VERSION=20
-   NPM_VERSION=10
-   NODE_ENV=production
-   OPENROUTER_API_KEY=your_api_key_here
-   ```
+網站部署在 Cloudflare Workers，設定在 [wrangler.jsonc](wrangler.jsonc)。
 
-### AI 助手設定 (OpenRouter)
-
-本專案的 AI 助手功能使用 OpenRouter 提供服務。部署時請確保已設定 `OPENROUTER_API_KEY` 環境變數。
-
-### 手動部署
+第一次部署前，先設定 AI 助手的金鑰：
 
 ```bash
-# 建構專案
-pnpm build:production
-
-# 使用 Wrangler CLI 部署
-npx wrangler pages deploy dist --project-name transpal-astro
+pnpm exec wrangler secret put OPENROUTER_API_KEY
 ```
 
-## 🔧 維護指南
-
-### 新增會議記錄
-
-1. **準備 JSON 檔案**
-
-   ```json
-   {
-     "version": "1.0",
-     "info": {
-       "name": "會議名稱",
-       "date": "2025-01-16",
-       "time": "14:00",
-       "description": "會議描述",
-       "filename": "2025-01-16-meeting-name",
-       "slug": "2025-01-16-meeting-name"
-     },
-     "content": [
-       {
-         "id": "1",
-         "speaker": "發言者姓名",
-         "text": "發言內容",
-         "type": "speech",
-         "start": 0,
-         "end": 30
-       }
-     ]
-   }
-   ```
-
-2. **檔案放置**
-   - 將 JSON 檔案放入 `public/speeches/`
-   - 檔名格式：`YYYY-MM-DD-description.json`
-   - 頭像圖片放入 `public/avatars/`（檔名需與發言者姓名一致）
-
-3. **重新建構**
-   ```bash
-   pnpm generate-data
-   pnpm build:production
-   ```
-
-### 定期維護任務
-
-#### 每週檢查
-
-- [ ] 檢查網站可用性和載入速度
-- [ ] 驗證搜尋功能正常運作
-- [ ] 監控 Cloudflare Pages 部署狀態
-
-#### 每月檢查
-
-- [ ] 更新 pnpm 依賴套件 (`pnpm outdated && pnpm update`)
-- [ ] 執行安全漏洞掃描 (`pnpm audit`)
-- [ ] 檢查 Core Web Vitals 指標
-- [ ] 備份重要資料檔案
-
-#### 每季檢查
-
-- [ ] 更新 Node.js 版本
-- [ ] 檢查 Astro 框架更新
-- [ ] 審查安全標頭設定
-- [ ] 效能基準測試
-
-## 📈 效能監控
-
-### 監控工具
-
-- **Lighthouse CI** - 自動化效能測試
-- **Google PageSpeed Insights** - 線上效能分析
-- **WebPageTest** - 詳細載入時間分析
-- **Cloudflare Analytics** - CDN 效能監控
-
-### 測試與建構指令
+之後每次部署：
 
 ```bash
-# 執行所有測試
-pnpm test
-
-# 建構專案
-pnpm build
-
-# 生產建構
-pnpm build:production
-
-# 清理並優化
-pnpm optimize
+pnpm run build
+pnpm run deploy
 ```
 
-## 🛡️ 安全特性
+## 專案結構
 
-- **內容安全政策 (CSP)** - 防止 XSS 攻擊
-- **HTTPS 強制加密** - 所有流量加密傳輸
-- **安全標頭** - 完整的 HTTP 安全標頭設定
-- **依賴安全掃描** - 定期檢查套件漏洞
+| 路徑                   | 內容                                  |
+| ---------------------- | ------------------------------------- |
+| `public/speeches/`     | 逐字稿                                |
+| `public/avatars/`      | 講者頭像                              |
+| `src/pages/`           | 頁面                                  |
+| `src/components/`      | Astro 與 React 元件                   |
+| `src/data/recordings/` | 錄音來源與播放時間軸，由腳本產生      |
+| `src/worker/`          | Cloudflare Worker，提供 AI 助手的 API |
+| `scripts/`             | 產生搜尋資料與播放時間軸的腳本        |
+| `docs/`                | 詞彙表與語音辨識提示詞                |
 
-## 🧪 測試
+程式碼慣例與設計規範寫在 [AGENTS.md](AGENTS.md)。
 
-```bash
-# 執行所有測試
-pnpm test
+## 授權
 
-# 檢查程式碼
-pnpm check
-```
-
-## 🤝 貢獻指南
-
-1. Fork 專案
-2. 建立功能分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交變更 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 開啟 Pull Request
-
-## 📄 授權
-
-本專案採用 MIT 授權條款 - 詳見 [LICENSE](LICENSE) 檔案。
+程式碼採用 [MIT 授權](https://github.com/DrJuChunKoO/TransPal/blob/legacy/LICENSE)。

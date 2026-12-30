@@ -2,7 +2,7 @@
 
 A static site of transcripts of conversations and hearings with legislator 葛如鈞, at transpal.juchunko.com. Astro builds the pages, React runs the interactive parts, and a Cloudflare Worker (`src/worker/index.ts`) serves the build and the chat API. Site text is Taiwanese Traditional Chinese (台灣繁體中文).
 
-This file lists what the code does not tell you. `README.md` and `src/test/README.md` are partly out of date, so trust `package.json` over them.
+This file lists what the code does not tell you. `src/test/README.md` is partly out of date, so trust `package.json` over it.
 
 ## Commands
 
