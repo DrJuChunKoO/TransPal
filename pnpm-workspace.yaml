@@ -1,8 +1,14 @@
 packages:
   - .
 
-
 allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+
+# Security fixes for packages whose parents pin an older version. Remove a line
+# once the parent asks for a fixed version itself.
+overrides:
+  "fflate@<0.7.5": 0.7.5
+  "postcss@<8.5.23": ^8.5.35
+  "postcss-selector-parser@<6.1.6": ^6.1.6
