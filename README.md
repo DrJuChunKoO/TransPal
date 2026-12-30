@@ -114,3 +114,5 @@ pnpm run deploy
 ## 授權
 
 程式碼採用 [MIT 授權](LICENSE)。
+
+錄音檔和逐字稿（`public/speeches/`）不在 MIT 授權範圍內。
