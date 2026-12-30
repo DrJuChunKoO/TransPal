@@ -109,6 +109,13 @@
       vector-effect: non-scaling-stroke;
     }
   }
+  .voice-vertical {
+    container-type: size;
+
+    path {
+      stroke-width: calc(100cqb / var(--columns) * 0.56);
+    }
+  }
   .voice-legislator {
     stroke: var(--foreground);
   }
@@ -120,6 +127,17 @@
   }
   .voice-draw svg {
     animation: voice-draw 1.1s var(--ease-out) both;
+  }
+  .voice-draw.voice-vertical svg {
+    animation-name: voice-draw-down;
+  }
+  @keyframes voice-draw-down {
+    from {
+      clip-path: inset(0 -10% 100% -10%);
+    }
+    to {
+      clip-path: inset(0 -10% -1% -10%);
+    }
   }
   @keyframes voice-draw {
     from {

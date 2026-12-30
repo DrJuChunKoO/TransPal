@@ -18,6 +18,8 @@ interface VoiceMapProps {
   position?: number | null;
   /** How many columns share one bar on phones. */
   narrowStep?: number;
+  /** Runs from top to bottom, with 葛如鈞 on the left. */
+  vertical?: boolean;
   className?: string;
 }
 
@@ -33,6 +35,7 @@ export default function VoiceMap({
   onPick,
   position = null,
   narrowStep = 2,
+  vertical = false,
   className,
 }: VoiceMapProps) {
   const pointerDown = useRef(false);
@@ -40,8 +43,12 @@ export default function VoiceMap({
   const value = active ?? position ?? 0;
 
   const indexAt = (event: React.PointerEvent<HTMLElement>) => {
-    const { left, width } = event.currentTarget.getBoundingClientRect();
-    const index = Math.floor(((event.clientX - left) / width) * columns.length);
+    const { left, top, width, height } =
+      event.currentTarget.getBoundingClientRect();
+    const share = vertical
+      ? (event.clientY - top) / height
+      : (event.clientX - left) / width;
+    const index = Math.floor(share * columns.length);
     return Math.min(last, Math.max(0, index));
   };
 
@@ -49,20 +56,35 @@ export default function VoiceMap({
     <div
       className={cn(
         "voice has-focus-visible:ring-ring has-focus-visible:ring-offset-background relative rounded-md has-focus-visible:ring-2 has-focus-visible:ring-offset-4",
+        vertical && "voice-vertical",
         className,
       )}
     >
-      <Bars columns={columns} active={active} className="max-sm:hidden" />
-      <Bars
-        columns={mergeColumns(columns, narrowStep)}
-        active={active === null ? null : Math.floor(active / narrowStep)}
-        className="sm:hidden"
-      />
+      {vertical ? (
+        <Bars columns={columns} active={active} vertical />
+      ) : (
+        <>
+          <Bars columns={columns} active={active} className="max-sm:hidden" />
+          <Bars
+            columns={mergeColumns(columns, narrowStep)}
+            active={active === null ? null : Math.floor(active / narrowStep)}
+            className="sm:hidden"
+          />
+        </>
+      )}
       {position !== null && (
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute -inset-y-1 w-0.5 -translate-x-1/2 rounded-full bg-blue-600 dark:bg-blue-400"
-          style={{ left: `${((position + 0.5) / columns.length) * 100}%` }}
+          className={cn(
+            "pointer-events-none absolute rounded-full bg-blue-600 dark:bg-blue-400",
+            vertical
+              ? "-inset-x-1 h-0.5 -translate-y-1/2"
+              : "-inset-y-1 w-0.5 -translate-x-1/2",
+          )}
+          style={{
+            [vertical ? "top" : "left"]:
+              `${((position + 0.5) / columns.length) * 100}%`,
+          }}
         />
       )}
       <input
@@ -72,7 +94,10 @@ export default function VoiceMap({
         value={value}
         aria-label="對話位置，按 Enter 前往"
         aria-valuetext={`${columns[value].speaker}：${columns[value].text}`}
-        className="absolute inset-0 m-0 size-full cursor-pointer touch-pan-y opacity-0"
+        className={cn(
+          "absolute inset-0 m-0 size-full cursor-pointer opacity-0",
+          vertical ? "touch-none [writing-mode:vertical-lr]" : "touch-pan-y",
+        )}
         // The thumb does not sit exactly under the pointer, so pointers are
         // measured below and only the keyboard goes through here.
         onChange={(event) => {
@@ -108,31 +133,42 @@ export default function VoiceMap({
 interface BarsProps {
   columns: Pick<VoiceColumn, "legislator" | "others">[];
   active: number | null;
-  className: string;
+  vertical?: boolean;
+  className?: string;
 }
 
-function Bars({ columns, active, className }: BarsProps) {
+function Bars({ columns, active, vertical, className }: BarsProps) {
   return (
     <svg
-      viewBox={`0 0 ${columns.length} ${VOICE_HEIGHT}`}
+      viewBox={
+        vertical
+          ? `0 0 ${VOICE_HEIGHT} ${columns.length}`
+          : `0 0 ${columns.length} ${VOICE_HEIGHT}`
+      }
       preserveAspectRatio="none"
       aria-hidden="true"
       className={className}
       style={{ "--columns": columns.length } as React.CSSProperties}
     >
-      <path className="voice-others" d={voicePath(columns, "others")} />
-      <path className="voice-legislator" d={voicePath(columns, "legislator")} />
-      {active !== null && (
-        <g transform={`translate(${active} 0)`}>
-          <path
-            className="voice-active"
-            d={
-              voicePath([columns[active]], "legislator") +
-              voicePath([columns[active]], "others")
-            }
-          />
-        </g>
-      )}
+      {/* The matrix swaps x and y. */}
+      <g transform={vertical ? "matrix(0 1 1 0 0 0)" : undefined}>
+        <path className="voice-others" d={voicePath(columns, "others")} />
+        <path
+          className="voice-legislator"
+          d={voicePath(columns, "legislator")}
+        />
+        {active !== null && (
+          <g transform={`translate(${active} 0)`}>
+            <path
+              className="voice-active"
+              d={
+                voicePath([columns[active]], "legislator") +
+                voicePath([columns[active]], "others")
+              }
+            />
+          </g>
+        )}
+      </g>
     </svg>
   );
 }

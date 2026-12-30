@@ -14,8 +14,10 @@ interface SpeechMapProps {
 }
 
 /**
- * Map of the conversation in the page header. Once it scrolls out of view a
- * small copy moves into the site navigation and shows the reading position.
+ * Map of the conversation. On wide screens it stands beside the page, in the
+ * padding of the nearest positioned parent. On narrow ones it lies in the page
+ * header, and once that scrolls out of view a small copy moves into the site
+ * navigation. Both the upright map and the copy show the reading position.
  */
 export default function SpeechMap({ columns }: SpeechMapProps) {
   const headerRef = useRef<HTMLDivElement>(null);
@@ -33,12 +35,19 @@ export default function SpeechMap({ columns }: SpeechMapProps) {
     const update = () => {
       frame = 0;
       const header = headerRef.current?.getBoundingClientRect();
-      const docked = header !== undefined && header.bottom < 64;
+      if (!header) return;
+      // The map in the header is not displayed while the upright one is.
+      const upright = header.height === 0;
+      const docked = !upright && header.bottom < 64;
       setDock(docked ? navDock : null);
-      if (!docked) return;
+      if (!docked && !upright) return;
 
       // Last column whose message starts above the reading line.
-      const line = window.innerHeight * READING_LINE;
+      // The line sinks near the end of the page, so that the end is reached.
+      const { innerHeight, scrollY } = window;
+      const below =
+        document.documentElement.scrollHeight - scrollY - innerHeight;
+      const line = Math.max(innerHeight * READING_LINE, innerHeight - below);
       let low = 0;
       let high = columns.length;
       while (low < high) {
@@ -77,29 +86,64 @@ export default function SpeechMap({ columns }: SpeechMapProps) {
   const preview = active === null ? null : columns[active];
 
   return (
-    <div ref={headerRef}>
-      <VoiceMap
-        columns={columns}
-        active={dock ? null : active}
-        onActive={setActive}
-        onPick={goTo}
-        className="voice-draw h-24 sm:h-32"
-      />
-      <p className="text-muted-foreground mt-4 flex h-6 items-center gap-5 text-sm">
-        {preview && !dock ? (
-          <span className="truncate">
-            <span className="text-foreground font-semibold">
-              {preview.speaker}
+    <>
+      <div
+        ref={headerRef}
+        className="[view-transition-name:conversation] lg:hidden"
+      >
+        <VoiceMap
+          columns={columns}
+          active={dock ? null : active}
+          onActive={setActive}
+          onPick={goTo}
+          className="voice-draw h-24 sm:h-32"
+        />
+        <p className="text-muted-foreground mt-4 flex h-6 items-center gap-5 text-sm">
+          {preview && !dock ? (
+            <span className="truncate">
+              <span className="text-foreground font-semibold">
+                {preview.speaker}
+              </span>
+              <span className="ml-3">{preview.text}</span>
             </span>
-            <span className="ml-3">{preview.text}</span>
-          </span>
-        ) : (
-          <>
-            <LegendKey className="bg-foreground" label="葛如鈞" />
-            <LegendKey className="bg-(--voice-others)" label="其他人" />
-          </>
-        )}
-      </p>
+          ) : (
+            <>
+              <LegendKey className="bg-foreground" label="葛如鈞" />
+              <LegendKey className="bg-(--voice-others)" label="其他人" />
+            </>
+          )}
+        </p>
+      </div>
+      <div className="absolute top-0 right-0 bottom-8 hidden w-24 lg:block print:hidden">
+        {/* The space below keeps clear of the chat button and the player. */}
+        <div className="sticky top-[calc(var(--nav-height)+1.5rem)] flex h-[calc(100dvh-var(--nav-height)-6.5rem-var(--player-height,0px))] max-h-full flex-col gap-3">
+          <p className="text-muted-foreground grid grid-cols-2 gap-3 text-xs">
+            <span className="text-foreground text-right">葛如鈞</span>
+            <span>其他人</span>
+          </p>
+          <div className="relative min-h-0 flex-1">
+            <VoiceMap
+              columns={columns}
+              active={active}
+              position={position}
+              onActive={setActive}
+              onPick={goTo}
+              vertical
+              className="voice-draw h-full"
+            />
+            {preview && active !== null && (
+              <div
+                className="bg-popover ring-border pointer-events-none absolute right-[calc(100%+1rem)] z-10 w-72 -translate-y-1/2 rounded-2xl px-4 py-3 shadow-lg ring-1"
+                style={{
+                  top: `clamp(2.5rem, ${((active + 0.5) / columns.length) * 100}%, 100% - 2.5rem)`,
+                }}
+              >
+                <Preview {...preview} />
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
       {typeof document !== "undefined" &&
         document.getElementById("nav-dock") &&
         createPortal(
@@ -125,10 +169,7 @@ export default function SpeechMap({ columns }: SpeechMapProps) {
                   />
                   {preview && (
                     <div className="bg-popover ring-border pointer-events-none fixed inset-x-4 top-[calc(var(--nav-height)+0.5rem)] rounded-2xl px-4 py-3 text-sm shadow-lg ring-1 sm:absolute sm:inset-x-0 sm:top-[calc(100%+1.25rem)]">
-                      <p className="font-semibold">{preview.speaker}</p>
-                      <p className="text-muted-foreground mt-0.5 line-clamp-2">
-                        {preview.text}
-                      </p>
+                      <Preview {...preview} />
                     </div>
                   )}
                 </motion.div>
@@ -137,7 +178,16 @@ export default function SpeechMap({ columns }: SpeechMapProps) {
           </MotionConfig>,
           document.getElementById("nav-dock")!,
         )}
-    </div>
+    </>
+  );
+}
+
+function Preview({ speaker, text }: Pick<MapColumn, "speaker" | "text">) {
+  return (
+    <>
+      <p className="font-semibold">{speaker}</p>
+      <p className="text-muted-foreground mt-0.5 line-clamp-2">{text}</p>
+    </>
   );
 }
 
