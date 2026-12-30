@@ -6,7 +6,7 @@ This document provides essential instructions for AI agents working in this repo
 
 - **Development:** `pnpm run dev` (Starts Astro dev server)
 - **Build:** `pnpm run build` (Generates search data and builds the project)
-- **Type Check:** `pnpm run check` (Runs `astro check` for Astro files and TypeScript)
+- **Type Check:** `pnpm run check` (Runs `tsc` on TypeScript and Astro files; `@astrojs/ts-content-mapper` lets it read `.astro`)
 - **Run All Tests:** `pnpm run test` (Runs Vitest)
 - **Run Single Test:** `npx vitest <file-path>` (e.g., `npx vitest src/utils/speeches.test.ts`)
 - **Generate Data:** `pnpm run generate-data` (Updates `public/search-data.json` from JSON files in `public/speeches/`)
