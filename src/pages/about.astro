@@ -1,6 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import ProseWrapper from "../components/ProseWrapper.astro";
+import ArticlePage from "../components/ArticlePage.astro";
 
 const pageTitle = "關於 - TransPal";
 const pageDescription =
@@ -35,21 +35,24 @@ const structuredData = {
   ogUrl={canonicalUrl}
   structuredData={structuredData}
 >
-  <div class="container mx-auto max-w-4xl px-4 py-8">
-    <ProseWrapper>
-      <h1>關於</h1>
-      <p>
-        TransPal
-        是對話逐字稿網站，透過文字記錄對話內容，並且提供搜尋功能，讓使用者可以快速找到自己需要的內容。
-      </p>
+  <ArticlePage title="關於">
+    <p>
+      TransPal
+      是對話逐字稿網站，透過文字記錄對話內容，並且提供搜尋功能，讓使用者可以快速找到自己需要的內容。
+    </p>
 
-      <h2>原始碼</h2>
-      <p>
-        你可以在 <a
-          href="https://github.com/DrJuChunKoO/TransPal"
-          target="_blank">GitHub</a
-        > 中，找到這個網站的原始碼和相關部署說明。
-      </p>
-    </ProseWrapper>
-  </div>
+    <h2>波形怎麼看</h2>
+    <p>
+      每場對話的波形由逐字稿畫成，由左到右是對話的先後，每一格的字數相同。往上是葛如鈞的發言，往下是其他人的發言。點波形的任一處，就會跳到那一段。
+    </p>
+
+    <h2>原始碼</h2>
+    <p>
+      你可以在 <a
+        href="https://github.com/DrJuChunKoO/TransPal"
+        target="_blank"
+        rel="noopener noreferrer">GitHub</a
+      > 中，找到這個網站的原始碼和相關部署說明。
+    </p>
+  </ArticlePage>
 </Layout>

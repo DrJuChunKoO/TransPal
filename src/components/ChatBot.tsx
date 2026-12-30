@@ -148,7 +148,7 @@ function QuickPromptList({
           className="group text-muted-foreground hover:text-foreground flex cursor-pointer items-center gap-0.5 rounded p-1 text-left text-sm transition-all hover:font-medium hover:tracking-wide"
         >
           {quickPrompt.text}
-          <LucideArrowRight className="size-4 opacity-50 transition-all group-hover:translate-x-0.5 group-hover:opacity-100" />
+          <LucideArrowRight className="text-muted-foreground group-hover:text-foreground size-4 transition-all group-hover:translate-x-0.5" />
         </button>
       ))}
     </div>
@@ -306,7 +306,7 @@ export default function ChatBot() {
           <motion.button
             type="button"
             layoutId="chat-bot"
-            className="bg-card/75 ring-border/50 text-foreground hover:bg-muted fixed right-4 bottom-[calc(1rem+var(--player-height,0px))] z-40 flex w-max cursor-pointer items-center gap-2 rounded-full px-4 py-3 text-base shadow-lg ring-1 backdrop-blur-xl transition-colors md:py-2 md:text-sm"
+            className="bg-card/75 ring-border/50 text-foreground hover:bg-muted fixed right-4 bottom-[calc(1rem+var(--player-height,0px))] z-40 flex w-max cursor-pointer items-center gap-2 rounded-full p-3.5 text-sm font-medium shadow-lg ring-1 backdrop-blur-xl transition-colors sm:px-4 sm:py-2.5"
             aria-label="開啟 AI 助手對話視窗"
             aria-expanded={false}
             aria-controls="chat-bot-panel"
@@ -318,7 +318,8 @@ export default function ChatBot() {
               layoutId="chat-bot-title"
               className="flex items-center gap-2"
             >
-              <LucideBot className="text-primary size-5" />和 AI 一起討論
+              <LucideBot className="text-primary size-5" />
+              <span className="hidden sm:inline">和 AI 一起討論</span>
             </motion.span>
           </motion.button>
         )}

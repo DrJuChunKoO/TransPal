@@ -1,61 +1,56 @@
 ---
-import { getSpeeches } from "../utils/speeches";
-import LucideArrowRight from "~icons/lucide/arrow-right";
+import ConversationRow from "./ConversationRow.astro";
+import type { Props as Conversation } from "./ConversationRow.astro";
 
-// Get all speeches and sort by date (newest first)
-const speeches = await getSpeeches();
-const sortedSpeeches = speeches.sort((a, b) => {
-  const dateA = new Date(a.date);
-  const dateB = new Date(b.date);
-  return dateB.getTime() - dateA.getTime();
-});
-
-// Format date for display
-function formatDate(dateString: string): string {
-  const date = new Date(dateString);
-  return date.toLocaleDateString("zh-TW", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
+export interface Props {
+  /** Newest first. */
+  conversations: Conversation[];
 }
+
+const { conversations } = Astro.props;
+
+const years = Map.groupBy(conversations, ({ speech }) =>
+  speech.info.date.slice(0, 4),
+);
 ---
 
-<section aria-labelledby="speeches-heading">
-  {
-    sortedSpeeches.length === 0 ? (
-      <div class="py-12 text-center" role="status" aria-live="polite">
-        <div class="text-muted-foreground text-base sm:text-lg">
-          目前沒有對話
-        </div>
-      </div>
-    ) : (
-      <div class="flex flex-col gap-2">
-        {sortedSpeeches.map((speech) => (
-          <a
-            href={`/speeches/${speech.filename}/`}
-            class="group bg-muted hover:bg-accent relative flex items-center justify-between overflow-hidden rounded-xl p-4 transition-colors"
-            aria-describedby={`speech-date-${speech.filename}`}
-          >
-            <div>
-              <h3 class="text-foreground line-clamp-2 text-base font-semibold">
-                {speech.name}
-              </h3>
-              <time
-                id={`speech-date-${speech.filename}`}
-                datetime={speech.date}
-                class="text-muted-foreground text-xs"
-              >
-                {formatDate(speech.date)}
-              </time>
-            </div>
-
-            <div class="bg-muted text-muted-foreground group-hover:bg-accent group-hover:text-foreground flex size-8 shrink-0 items-center justify-center rounded-full transition-colors">
-              <LucideArrowRight />
-            </div>
-          </a>
+{
+  conversations.length === 0 && (
+    <p class="text-muted-foreground py-12">目前沒有對話</p>
+  )
+}
+{
+  [...years].map(([year, items]) => (
+    <section
+      class="split border-border border-t pt-6 pb-10 sm:pb-14"
+      aria-labelledby={`year-${year}`}
+    >
+      <h2
+        id={`year-${year}`}
+        class="pb-2 text-2xl font-bold tracking-tight tabular-nums lg:sticky lg:top-[calc(var(--nav-height)+1.5rem)] lg:self-start lg:pt-3 lg:text-3xl"
+      >
+        {year}
+      </h2>
+      <div>
+        {items.map((item) => (
+          <ConversationRow {...item} />
         ))}
       </div>
-    )
-  }
-</section>
+    </section>
+  ))
+}
+
+<script>
+  // The strip of the chosen conversation grows into the map on its page.
+  document.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+    const strip = event.target
+      .closest("[data-conversation]")
+      ?.querySelector<HTMLElement>("[data-voice-strip]");
+    if (!strip) return;
+    document
+      .querySelectorAll<HTMLElement>("[data-voice-strip]")
+      .forEach((other) => (other.style.viewTransitionName = ""));
+    strip.style.viewTransitionName = "conversation";
+  });
+</script>

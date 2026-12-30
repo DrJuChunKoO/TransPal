@@ -3,7 +3,7 @@ export interface SpeechContentItem {
   id: string;
   speaker: string;
   text: string;
-  type: "speech" | "divider" | "markdown";
+  type: "speech" | "divider" | "event" | "markdown";
   start?: number;
   end?: number;
 }

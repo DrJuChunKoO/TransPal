@@ -1,0 +1,47 @@
+---
+import type { SpeechDetail } from "../types/speech";
+import type { Recording } from "../types/recording";
+import TitleText from "./TitleText.astro";
+import VoiceStrip from "./VoiceStrip.astro";
+import { guestLabel } from "../utils/conversation";
+import { formatDuration, formatMonthDay } from "../utils/format";
+import LucideHeadphones from "~icons/lucide/headphones";
+
+export interface Props {
+  filename: string;
+  speech: SpeechDetail;
+  recording: Recording | null;
+}
+
+const { filename, speech, recording } = Astro.props;
+const { name, date } = speech.info;
+
+const guests = guestLabel(speech.content);
+---
+
+<a
+  href={`/speeches/${filename}/`}
+  class="group hover:bg-muted focus-visible:bg-muted -mx-4 grid gap-x-8 gap-y-4 rounded-2xl px-4 py-5 transition-colors duration-150 outline-none sm:grid-cols-[minmax(0,1fr)_13rem] sm:items-center"
+  data-conversation
+>
+  <div>
+    <h3 class="text-lg leading-snug font-semibold text-pretty">
+      <TitleText text={name} />
+    </h3>
+    <p
+      class="text-muted-foreground mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm"
+    >
+      <time datetime={date} class="tabular-nums">{formatMonthDay(date)}</time>
+      {guests && <span>{guests}</span>}
+      {
+        recording && (
+          <span class="flex items-center gap-1.5">
+            <LucideHeadphones className="size-3.5" aria-label="錄音" />
+            {formatDuration(recording.duration)}
+          </span>
+        )
+      }
+    </p>
+  </div>
+  <VoiceStrip content={speech.content} class="h-10" />
+</a>

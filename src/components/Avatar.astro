@@ -146,11 +146,6 @@ const avatarId = `avatar-${speakerName.replace(/[^a-zA-Z0-9]/g, "-")}-${Math.ran
     aspect-ratio: 1;
   }
 
-  [id^="avatar-"] img {
-    image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
-  }
-
   /* Improve text rendering in fallback avatars */
   [id^="avatar-"] div {
     text-rendering: optimizeLegibility;

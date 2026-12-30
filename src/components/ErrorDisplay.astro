@@ -1,132 +1,70 @@
 ---
+import type { SpeechMetadata } from "../types/speech";
+import { buttonVariants } from "./ui/button";
+import { formatDate } from "../utils/format";
+
 export interface Props {
-  title?: string;
-  message?: string;
-  type?: "error" | "warning" | "info";
-  showRetry?: boolean;
-  showHome?: boolean;
-  showBack?: boolean;
-  context?: string;
-  details?: string;
+  title: string;
+  message: string;
+  /** Conversations to read instead. */
+  suggestions?: SpeechMetadata[];
 }
 
-const {
-  title = "發生錯誤",
-  message = "抱歉，發生了未預期的錯誤。",
-  type = "error",
-  showRetry = true,
-  showHome = true,
-  showBack = true,
-  context,
-  details,
-} = Astro.props;
-
-// Icon and color mapping based on error type
-const typeConfig = {
-  error: {
-    icon: "M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z",
-    bgColor: "bg-destructive/10",
-    borderColor: "border-destructive/30",
-    iconColor: "text-destructive",
-    titleColor: "text-destructive",
-    textColor: "text-destructive",
-  },
-  warning: {
-    icon: "M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z",
-    bgColor: "bg-yellow-50 dark:bg-yellow-900/20",
-    borderColor: "border-yellow-200 dark:border-yellow-800",
-    iconColor: "text-yellow-400",
-    titleColor: "text-yellow-800 dark:text-yellow-200",
-    textColor: "text-yellow-700 dark:text-yellow-300",
-  },
-  info: {
-    icon: "M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z",
-    bgColor: "bg-blue-50 dark:bg-blue-900/20",
-    borderColor: "border-blue-200 dark:border-blue-800",
-    iconColor: "text-blue-400",
-    titleColor: "text-blue-800 dark:text-blue-200",
-    textColor: "text-blue-700 dark:text-blue-300",
-  },
-};
-
-const config = typeConfig[type];
+const { title, message, suggestions = [] } = Astro.props;
+const buttonClass = "h-11 cursor-pointer rounded-full px-5";
 ---
 
-<div
-  class={`${config.bgColor} ${config.borderColor} border rounded-lg p-4 sm:p-6 my-4`}
->
-  <div class="flex items-start">
-    <div class="flex-shrink-0">
-      <svg
-        class={`h-5 w-5 ${config.iconColor}`}
-        viewBox="0 0 20 20"
-        fill="currentColor"
-      >
-        <path fill-rule="evenodd" d={config.icon} clip-rule="evenodd"></path>
-      </svg>
-    </div>
-    <div class="ml-3 flex-1">
-      <h3 class={`text-sm font-medium ${config.titleColor} mb-2`}>
-        {title}
-      </h3>
-      <div class={`text-sm ${config.textColor} mb-4`}>
-        <p>{message}</p>
-        {context && <p class="mt-2 text-xs opacity-75">內容：{context}</p>}
-      </div>
-
-      <!-- Error details for development -->
-      {
-        details && import.meta.env.DEV && (
-          <details class="mt-3">
-            <summary
-              class={`text-xs ${config.textColor} cursor-pointer hover:opacity-80`}
-            >
-              顯示技術詳情
-            </summary>
-            <div
-              class={`mt-2 p-2 ${config.bgColor} rounded font-mono text-xs ${config.textColor} max-h-32 overflow-auto`}
-            >
-              <pre class="whitespace-pre-wrap">{details}</pre>
-            </div>
-          </details>
-        )
-      }
-
-      <!-- Action buttons -->
-      <div class="mt-4 flex flex-wrap gap-2">
-        {
-          showRetry && (
-            <button
-              onclick="window.location.reload()"
-              class={`text-sm ${config.bgColor} ${config.titleColor} touch-manipulation rounded-md px-3 py-1 transition-opacity hover:opacity-80 focus:ring-2 focus:ring-offset-2 focus:outline-none`}
-            >
-              重新載入
-            </button>
-          )
-        }
-
-        {
-          showBack && (
-            <button
-              onclick="history.back()"
-              class={`text-sm ${config.bgColor} ${config.titleColor} touch-manipulation rounded-md px-3 py-1 transition-opacity hover:opacity-80 focus:ring-2 focus:ring-offset-2 focus:outline-none`}
-            >
-              返回上頁
-            </button>
-          )
-        }
-
-        {
-          showHome && (
-            <a
-              href="/"
-              class="bg-muted text-foreground hover:bg-accent focus:ring-ring focus:ring-offset-background touch-manipulation rounded-md px-3 py-1 text-sm transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none"
-            >
-              返回首頁
-            </a>
-          )
-        }
-      </div>
-    </div>
+<div class="page pt-14 sm:pt-24">
+  <h1
+    class="max-w-3xl text-4xl leading-tight font-bold tracking-tight sm:text-6xl"
+  >
+    {title}
+  </h1>
+  <p
+    class="text-muted-foreground mt-4 max-w-2xl text-lg leading-relaxed wrap-anywhere sm:text-xl"
+  >
+    {message}
+  </p>
+  <div class="mt-8 flex flex-wrap gap-2">
+    <a href="/" class:list={[buttonVariants(), buttonClass]}>瀏覽所有對話</a>
+    <a
+      href="/#search"
+      class:list={[buttonVariants({ variant: "outline" }), buttonClass]}
+    >
+      搜尋
+    </a>
   </div>
+
+  {
+    suggestions.length > 0 && (
+      <section
+        class="split border-border mt-20 border-t pt-6"
+        aria-labelledby="suggestions-heading"
+      >
+        <h2 id="suggestions-heading" class="pt-3 text-xl font-bold">
+          最近的對話
+        </h2>
+        <ul>
+          {suggestions.map(({ filename, name, date }) => (
+            <li>
+              <a
+                href={`/speeches/${filename}/`}
+                class="hover:bg-muted focus-visible:bg-muted -mx-4 block rounded-2xl px-4 py-4 transition-colors outline-none"
+              >
+                <span class="block text-lg leading-snug font-semibold">
+                  {name}
+                </span>
+                <time
+                  datetime={date}
+                  class="text-muted-foreground mt-1 block text-sm"
+                >
+                  {formatDate(date)}
+                </time>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 </div>

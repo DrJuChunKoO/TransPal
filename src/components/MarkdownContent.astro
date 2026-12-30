@@ -3,25 +3,13 @@ import { processMarkdown } from "../utils/markdownCache";
 
 export interface Props {
   content: string;
-  className?: string;
-  size?: "sm" | "base" | "lg";
   cacheKey?: string;
 }
 
-const { content, className = "", size = "base", cacheKey } = Astro.props;
-
-// Process markdown with caching
-const processedContent = processMarkdown(content, cacheKey);
-
-// Size classes for responsive design
-const sizeClasses = {
-  sm: "prose-sm",
-  base: "prose",
-  lg: "prose-lg",
-};
+const { content, cacheKey } = Astro.props;
 ---
 
 <div
-  class={`${sizeClasses[size]} prose prose-gray dark:prose-invert max-w-none ${className}`}
-  set:html={processedContent}
+  class="prose prose-stone dark:prose-invert max-w-none"
+  set:html={processMarkdown(content, cacheKey)}
 />

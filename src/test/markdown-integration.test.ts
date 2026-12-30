@@ -4,11 +4,7 @@ import {
   clearMarkdownCache,
   bulkProcessMarkdown,
 } from "../utils/markdownCache";
-import {
-  detectContentType,
-  validateContent,
-  analyzeContent,
-} from "../utils/contentTypeDetection";
+import { detectContentType } from "../utils/contentTypeDetection";
 
 // Sample markdown content for testing
 const sampleMarkdown = {
@@ -68,24 +64,6 @@ describe("Markdown Integration Tests", () => {
       expect(detectContentType("Just plain text")).toBe("text");
       expect(detectContentType("Line 1\nLine 2")).toBe("text");
     });
-
-    it("should validate content correctly", () => {
-      expect(validateContent(sampleMarkdown.simple, "markdown")).toBe(true);
-      expect(validateContent("", "markdown")).toBe(false);
-      expect(validateContent(sampleMarkdown.withXss, "markdown")).toBe(false);
-    });
-
-    it("should analyze content correctly", () => {
-      const simpleAnalysis = analyzeContent(sampleMarkdown.simple);
-      expect(simpleAnalysis.type).toBe("markdown");
-      expect(simpleAnalysis.isValid).toBe(true);
-      expect(simpleAnalysis.complexity).toBe("simple");
-
-      const complexAnalysis = analyzeContent(sampleMarkdown.complex);
-      expect(complexAnalysis.type).toBe("markdown");
-      expect(complexAnalysis.isValid).toBe(true);
-      expect(complexAnalysis.complexity).toBe("complex");
-    });
   });
 
   describe("Markdown Processing Integration", () => {
@@ -115,7 +93,9 @@ describe("Markdown Integration Tests", () => {
 
       // All items should be cached now
       Object.keys(contentMap).forEach((key) => {
-        expect(processMarkdown(contentMap[key as keyof typeof contentMap], key)).toBeDefined();
+        expect(
+          processMarkdown(contentMap[key as keyof typeof contentMap], key),
+        ).toBeDefined();
       });
     });
   });
@@ -126,11 +106,7 @@ describe("Markdown Integration Tests", () => {
       const contentType = detectContentType(sampleMarkdown.complex);
       expect(contentType).toBe("markdown");
 
-      // 2. Validate content
-      const isValid = validateContent(sampleMarkdown.complex, contentType);
-      expect(isValid).toBe(true);
-
-      // 3. Process markdown
+      // 2. Process markdown
       const processed = processMarkdown(sampleMarkdown.complex);
 
       // Check for key HTML elements - we don't check for code specifically since

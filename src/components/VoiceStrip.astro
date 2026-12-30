@@ -1,0 +1,27 @@
+---
+import type { SpeechContentItem } from "../types/speech";
+import { VOICE_HEIGHT, voiceColumns, voicePath } from "../utils/conversation";
+
+export interface Props {
+  content: SpeechContentItem[];
+  /** Number of bars. */
+  columns?: number;
+  class?: string;
+}
+
+const { content, columns: count = 72, class: className } = Astro.props;
+const columns = voiceColumns(content, count);
+---
+
+{/* Who speaks when: 葛如鈞 above the middle, everyone else below. */}
+<div
+  class:list={["voice", className]}
+  style={`--columns:${count}`}
+  aria-hidden="true"
+  data-voice-strip
+>
+  <svg viewBox={`0 0 ${count} ${VOICE_HEIGHT}`} preserveAspectRatio="none">
+    <path class="voice-others" d={voicePath(columns, "others")}></path>
+    <path class="voice-legislator" d={voicePath(columns, "legislator")}></path>
+  </svg>
+</div>

@@ -124,7 +124,11 @@ export default function RecordingPlayer({
 
   return (
     <>
-      <Button size="lg" onClick={toggle}>
+      <Button
+        size="lg"
+        className="h-11 cursor-pointer gap-2 rounded-full px-5"
+        onClick={toggle}
+      >
         {active ? <LucidePause /> : <LucidePlay />}
         {active ? "暫停錄音" : "播放錄音"}
         <span className="tabular-nums">{formatTimestamp(duration)}</span>
@@ -137,7 +141,7 @@ export default function RecordingPlayer({
                 {!following && (
                   <Button
                     variant="outline"
-                    className="bg-card absolute -top-11 left-1/2 -translate-x-1/2 shadow-lg"
+                    className="bg-card absolute -top-12 left-1/2 h-9 -translate-x-1/2 rounded-full px-4 shadow-lg"
                     onClick={follow}
                   >
                     <LucideLocateFixed />
@@ -149,7 +153,7 @@ export default function RecordingPlayer({
                   className={
                     source.kind === "youtube"
                       ? // YouTube requires a visible player of at least 200×200.
-                        "bg-muted mb-3 h-50 w-full max-w-89 overflow-hidden rounded-2xl"
+                        "bg-muted mb-2 h-50 w-full max-w-89 overflow-hidden rounded-2xl"
                       : "hidden"
                   }
                 />
@@ -170,6 +174,7 @@ export default function RecordingPlayer({
                 <div className="flex flex-wrap items-center gap-1 sm:flex-nowrap sm:gap-2">
                   <Button
                     size="icon-lg"
+                    className="size-10 cursor-pointer rounded-full"
                     onClick={toggle}
                     aria-label={
                       status === "error" ? "重試" : active ? "暫停" : "播放"
@@ -187,6 +192,7 @@ export default function RecordingPlayer({
                   </Button>
                   <Button
                     size="icon-lg"
+                    className="size-10 cursor-pointer rounded-full"
                     variant="ghost"
                     aria-label={`倒退 ${SKIP_SECONDS} 秒`}
                     onClick={() => seekAndFollow(time - SKIP_SECONDS)}
@@ -195,6 +201,7 @@ export default function RecordingPlayer({
                   </Button>
                   <Button
                     size="icon-lg"
+                    className="size-10 cursor-pointer rounded-full"
                     variant="ghost"
                     aria-label={`快轉 ${SKIP_SECONDS} 秒`}
                     onClick={() => seekAndFollow(time + SKIP_SECONDS)}
@@ -203,7 +210,12 @@ export default function RecordingPlayer({
                   </Button>
                   <input
                     type="range"
-                    className="accent-primary order-first h-9 min-w-0 basis-full cursor-pointer sm:order-none sm:flex-1 sm:basis-0"
+                    className="player-slider order-first min-w-0 basis-full sm:order-none sm:mx-2 sm:flex-1 sm:basis-0"
+                    style={
+                      {
+                        "--progress": `${(time / duration) * 100}%`,
+                      } as React.CSSProperties
+                    }
                     aria-label="播放進度"
                     aria-valuetext={`${formatTimestamp(time)}，共 ${formatTimestamp(duration)}`}
                     min={0}
@@ -219,7 +231,7 @@ export default function RecordingPlayer({
                   </span>
                   <select
                     aria-label="播放速度"
-                    className="hover:bg-muted focus-visible:ring-ring/30 h-9 cursor-pointer rounded-2xl bg-transparent px-1 text-base outline-none focus-visible:ring-3 sm:px-2 sm:text-sm"
+                    className="hover:bg-muted focus-visible:ring-ring/30 h-10 cursor-pointer rounded-full bg-transparent px-1 text-base outline-none focus-visible:ring-3 sm:px-2 sm:text-sm"
                     value={rate}
                     onChange={(event) => {
                       const next = Number(event.target.value);
@@ -235,6 +247,7 @@ export default function RecordingPlayer({
                   </select>
                   <Button
                     size="icon-lg"
+                    className="size-10 cursor-pointer rounded-full"
                     variant="ghost"
                     aria-label="關閉播放器"
                     onClick={close}
@@ -279,13 +292,13 @@ function PlayerDock({ reducedMotion, children }: PlayerDockProps) {
       ref={ref}
       role="region"
       aria-label="錄音播放器"
-      className="bg-card border-border fixed inset-x-0 bottom-0 z-30 border-t pb-[env(safe-area-inset-bottom)] shadow-lg"
+      className="pointer-events-none fixed inset-x-0 bottom-0 z-30 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
       initial={reducedMotion ? { opacity: 0 } : { y: "100%" }}
       animate={reducedMotion ? { opacity: 1 } : { y: 0 }}
       exit={reducedMotion ? { opacity: 0 } : { y: "100%" }}
       transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
     >
-      <div className="relative mx-auto max-w-4xl px-3 py-3 lg:px-0">
+      <div className="bg-card/90 ring-border pointer-events-auto relative mx-auto max-w-3xl rounded-3xl p-2.5 shadow-xl ring-1 backdrop-blur-xl">
         {children}
       </div>
     </motion.div>

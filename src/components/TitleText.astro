@@ -1,0 +1,15 @@
+---
+import { splitTitleWords } from "../utils/titleWords";
+import { escapeHtml } from "../utils/format";
+
+export interface Props {
+  text: string;
+}
+
+// Built as a string, because line breaks in the template would show up as
+// spaces between the words.
+const html = splitTitleWords(Astro.props.text).map(escapeHtml).join("<wbr>");
+---
+
+{/* Lets a title wrap between words only. */}
+<span class="break-keep" set:html={html} />

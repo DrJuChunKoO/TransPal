@@ -1,0 +1,63 @@
+---
+import type { Recording } from "../types/recording";
+import Avatar from "./Avatar.astro";
+import TimedText from "./TimedText.astro";
+import { splitSpeaker, type Turn } from "../utils/conversation";
+import { formatTimestamp } from "../utils/playback";
+import { spanCues } from "../utils/recordings";
+import LucideLink from "~icons/lucide/link";
+
+export interface Props {
+  turn: Turn;
+  recording: Recording | null;
+}
+
+const { turn, recording } = Astro.props;
+const { name, detail } = splitSpeaker(turn.speaker);
+const cue =
+  recording &&
+  spanCues(turn.items.flatMap(({ id }) => recording.cues[id] ?? []));
+---
+
+<article class="split group gap-y-3 py-6 sm:py-7">
+  <header
+    class:list={[
+      "flex gap-3 lg:sticky lg:top-[calc(var(--nav-height)+1.5rem)] lg:self-start",
+      cue || detail ? "items-start" : "items-center",
+    ]}
+  >
+    <Avatar speakerName={turn.speaker} />
+    <div class="min-w-0 flex-1">
+      <div class="flex items-start gap-1">
+        <h3 class="leading-snug font-semibold sm:pt-0.5">{name}</h3>
+        <a
+          href={`#${turn.items[0].id}`}
+          aria-label="這段發言的連結"
+          class="halo hover:text-foreground -my-1 rounded-lg p-2 transition-colors [@media(hover:hover)]:invisible [@media(hover:hover)]:group-focus-within:visible [@media(hover:hover)]:group-hover:visible"
+        >
+          <LucideLink className="size-3.5" />
+        </a>
+      </div>
+      {
+        detail && (
+          <p class="text-muted-foreground mt-0.5 text-sm leading-snug">
+            {detail}
+          </p>
+        )
+      }
+      {
+        cue && (
+          <button
+            type="button"
+            data-seek={cue[0]}
+            aria-label={`從 ${formatTimestamp(cue[0])} 開始播放`}
+            class="halo text-muted-foreground hover:text-foreground -ml-2 block cursor-pointer rounded-lg px-2 py-1 text-sm tabular-nums transition-colors"
+          >
+            {formatTimestamp(cue[0])}
+          </button>
+        )
+      }
+    </div>
+  </header>
+  <TimedText items={turn.items} recording={recording} />
+</article>

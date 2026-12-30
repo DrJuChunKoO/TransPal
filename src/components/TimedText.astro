@@ -1,49 +1,75 @@
 ---
 import type { SpeechContentItem } from "../types/speech";
 import type { Recording } from "../types/recording";
-import ProseWrapper from "./ProseWrapper.astro";
 import { detectContentType } from "../utils/contentTypeDetection";
+import { flowParagraphs, needsSpace } from "../utils/conversation";
+import { escapeHtml } from "../utils/format";
 import { processMarkdown } from "../utils/markdownCache";
 import { spanCues, timePhrases } from "../utils/recordings";
 
 export interface Props {
   items: SpeechContentItem[];
-  recording: Recording;
+  recording: Recording | null;
 }
 
 const { items, recording } = Astro.props;
 
-const isPlain = (text: string) =>
-  detectContentType(text) === "text" && !/[*_`<]/.test(text);
+const isPlain = ({ text }: SpeechContentItem) =>
+  detectContentType(text) === "text" && !/[*_`<\n]/.test(text);
+
+type Section =
+  | { type: "text"; items: SpeechContentItem[] }
+  | { type: "markdown"; item: SpeechContentItem };
+
+// Plain items flow together into paragraphs, formatted ones stand alone.
+const sections: Section[] = [];
+for (const item of items) {
+  const last = sections.at(-1);
+  if (!isPlain(item)) sections.push({ type: "markdown", item });
+  else if (last?.type === "text") last.items.push(item);
+  else sections.push({ type: "text", items: [item] });
+}
+
+const cuesOf = (id: string) => recording?.cues[id];
+
+// Built as a string, because line breaks between tags in the template would
+// show up as spaces between the sentences.
+const paragraphHtml = (paragraph: SpeechContentItem[]) =>
+  paragraph
+    .map(({ id, text }, i) => {
+      const space = i > 0 && needsSpace(paragraph[i - 1].text, text) ? " " : "";
+      const phrases = timePhrases(text, cuesOf(id)).map(({ text, cue }) =>
+        cue
+          ? `<span data-start="${cue[0]}" data-end="${cue[1]}">${escapeHtml(text)}</span>`
+          : escapeHtml(text),
+      );
+      return `${space}<span id="${escapeHtml(id)}" data-message>${phrases.join("")}</span>`;
+    })
+    .join("");
 ---
 
 {/* `data-start` and `data-end` are read by useTranscriptSync. */}
-<ProseWrapper size="sm">
+<div
+  class="prose prose-stone dark:prose-invert text-foreground prose-p:my-4 first:prose-p:mt-0 max-w-2xl text-[1.0625rem] leading-[1.9] wrap-anywhere [&>*:first-child]:mt-0 [&>*:last-child]:mb-0"
+>
   {
-    items.map(({ id, text }) => {
-      const cues = recording.cues[id];
-      if (!isPlain(text)) {
-        const cue = spanCues(cues ?? []);
+    sections.map((section) => {
+      if (section.type === "markdown") {
+        const { id, text } = section.item;
+        const cue = spanCues(cuesOf(id) ?? []);
         return (
           <div
+            id={id}
+            data-message
             data-start={cue?.[0]}
             data-end={cue?.[1]}
             set:html={processMarkdown(text)}
           />
         );
       }
-      return (
-        <p>
-          {timePhrases(text, cues).map(({ text: phrase, cue }) =>
-            // set:text, because whitespace inside the tag would be rendered.
-            cue ? (
-              <span data-start={cue[0]} data-end={cue[1]} set:text={phrase} />
-            ) : (
-              <Fragment set:text={phrase} />
-            ),
-          )}
-        </p>
-      );
+      return flowParagraphs(section.items).map((paragraph) => (
+        <p set:html={paragraphHtml(paragraph)} />
+      ));
     })
   }
-</ProseWrapper>
+</div>
